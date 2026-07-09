@@ -1,0 +1,59 @@
+[
+  {
+    "hskLevel": 4,
+    "lessonNumber": 1,
+    "title": "HSK 4 Lesson 1 - Replace With Your Title",
+    "lines": [
+      {
+        "lineId": "hsk4-l1-t1-line1",
+        "chinese": "请把这句替换成你的课文内容。",
+        "pinyin": "Qǐng bǎ zhè jù tìhuàn chéng nǐ de kèwén nèiróng.",
+        "translation": "Please replace this sentence with your lesson content.",
+        "words": [
+          {
+            "word": "请",
+            "pinyin": "qǐng",
+            "meaning": "please"
+          },
+          {
+            "word": "替换",
+            "pinyin": "tìhuàn",
+            "meaning": "to replace"
+          }
+        ]
+      },
+      {
+        "lineId": "hsk4-l1-t1-line2",
+        "chinese": "这也是示例句子。",
+        "pinyin": "Zhè yě shì shìlì jùzi.",
+        "translation": "This is also an example sentence.",
+        "words": [
+          {
+            "word": "示例",
+            "pinyin": "shìlì",
+            "meaning": "example"
+          },
+          {
+            "word": "句子",
+            "pinyin": "jùzi",
+            "meaning": "sentence"
+          }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4-l1-gp1",
+        "title": "Replace With Grammar Point Title",
+        "description": "Write a short explanation of the grammar point here.",
+        "examples": [
+          {
+            "chinese": "请写一个例句。",
+            "pinyin": "Qǐng xiě yí gè lìjù.",
+            "translation": "Please write an example sentence."
+          }
+        ]
+      }
+    ]
+  }
+]

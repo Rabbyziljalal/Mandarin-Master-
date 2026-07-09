@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: mandarin-master-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGO_URI
+        sync: false   # Set manually in Render dashboard
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DEEPSEEK_API_KEY
+        sync: false   # Set manually in Render dashboard
+      - key: DEEPSEEK_URL
+        sync: false
+      - key: FRONTEND_URL
+        sync: false   # Set to your Vercel URL after deploying frontend
+      - key: CORS_ORIGIN
+        sync: false
+      - key: STORAGE_TYPE
+        value: local

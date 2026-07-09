@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f1f5f9" />
+      <stop offset="1" stop-color="#cbd5f5" />
+    </linearGradient>
+    <linearGradient id="hair" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#1f2937" />
+      <stop offset="1" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="skin" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f4c9a6" />
+      <stop offset="1" stop-color="#eebfa0" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)" />
+  <circle cx="200" cy="175" r="110" fill="url(#hair)" />
+  <ellipse cx="200" cy="205" rx="86" ry="100" fill="url(#skin)" />
+  <path d="M105 165 C125 90 275 90 295 165 C300 195 296 220 290 235" fill="url(#hair)" />
+  <ellipse cx="165" cy="205" rx="14" ry="10" fill="#0f172a" />
+  <ellipse cx="235" cy="205" rx="14" ry="10" fill="#0f172a" />
+  <circle cx="165" cy="203" r="3" fill="#f8fafc" />
+  <circle cx="235" cy="203" r="3" fill="#f8fafc" />
+  <path d="M182 240 C195 250 205 250 218 240" stroke="#0f172a" stroke-width="8" stroke-linecap="round" fill="none" />
+  <path d="M145 185 C160 175 175 175 190 182" stroke="#1f2937" stroke-width="6" stroke-linecap="round" fill="none" />
+  <path d="M210 182 C225 175 240 175 255 185" stroke="#1f2937" stroke-width="6" stroke-linecap="round" fill="none" />
+  <rect x="175" y="284" width="50" height="40" rx="20" fill="url(#skin)" />
+  <path d="M90 335 C115 290 155 270 200 270 C245 270 285 290 310 335" fill="#2563eb" />
+  <path d="M120 335 C140 305 165 292 200 292 C235 292 260 305 280 335" fill="#3b82f6" />
+</svg>

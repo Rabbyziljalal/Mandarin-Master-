@@ -1,0 +1,434 @@
+[
+  {
+    "hskLevel": 4,
+    "lessonNumber": 1,
+    "title": "HSK 4A Lesson 1 - 简单的爱情 (Simple love)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l1-t1-line1",
+        "chinese": "听说你男朋友李进跟你是一个学校的，是你同学吗？",
+        "pinyin": "Tīngshuō nǐ nánpéngyou Lǐ Jìn gēn nǐ shì yí gè xuéxiào de, shì nǐ tóngxué ma?",
+        "translation": "I heard your boyfriend Li Jin is from the same school as you; is he your classmate?",
+        "words": [
+          { "word": "听说", "pinyin": "tīngshuō", "meaning": "to be told; to hear of" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l1-t1-line2",
+        "chinese": "是的，他学的是新闻，我学的是法律。",
+        "pinyin": "Shì de, tā xué de shì xīnwén, wǒ xué de shì fǎlǜ.",
+        "translation": "Yes, he studied journalism and I studied law.",
+        "words": [
+          { "word": "法律", "pinyin": "fǎlǜ", "meaning": "law" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l1-t1-line3",
+        "chinese": "那你们是怎么认识的？",
+        "pinyin": "Nà nǐmen shì zěnme rènshi de?",
+        "translation": "Then how did you meet?",
+        "words": []
+      },
+      {
+        "lineId": "hsk4a-l1-t1-line4",
+        "chinese": "我们是在一次足球比赛中认识的。",
+        "pinyin": "Wǒmen shì zài yí cì zúqiú bǐsài zhōng rènshi de.",
+        "translation": "We met during a football match.",
+        "words": [
+          { "word": "印象", "pinyin": "yìnxiàng", "meaning": "impression" },
+          { "word": "深", "pinyin": "shēn", "meaning": "deep" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l1-t2-line1",
+        "chinese": "听说你跟男朋友要结婚了？",
+        "pinyin": "Tīngshuō nǐ gēn nánpéngyou yào jiéhūn le?",
+        "translation": "I heard you and your boyfriend are getting married?",
+        "words": [
+          { "word": "结婚", "pinyin": "jiéhūn", "meaning": "to get married" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l1-t2-line2",
+        "chinese": "是的，虽然我们认识的时间不长，但我从来没这么快乐过。",
+        "pinyin": "Shì de, suīrán wǒmen rènshi de shíjiān bù cháng, dàn wǒ cónglái méi zhème kuàilè guò.",
+        "translation": "Yes, although we haven't known each other long, I've never been this happy.",
+        "words": [
+          { "word": "从来", "pinyin": "cónglái", "meaning": "always; all along" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l1-gp1",
+        "title": "不仅……也/还/而且……",
+        "description": "Used to connect two clauses indicating further information or progression.",
+        "examples": [
+          { "chinese": "他不仅足球踢得好，性格也不错。", "pinyin": "Tā bùjǐn zúqiú tī de hǎo, xìnggé yě búcuò.", "translation": "Not only does he play football well, his personality is also good." }
+        ]
+      },
+      {
+        "id": "hsk4a-l1-gp2",
+        "title": "从来",
+        "description": "Indicates that a situation has remained unchanged from the past to the present.",
+        "examples": [
+          { "chinese": "老张从来不迟到。", "pinyin": "Lǎo Zhāng cónglái bù chídào.", "translation": "Old Zhang is never late." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 2,
+    "title": "HSK 4A Lesson 2 - 真正的朋友 (A true friend)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l2-t1-line1",
+        "chinese": "咱俩好久没聚了。",
+        "pinyin": "Zán liǎ hǎojiǔ méi jù le.",
+        "translation": "We haven't gathered for a long time.",
+        "words": [
+          { "word": "聚", "pinyin": "jù", "meaning": "to gather; to get together" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l2-t1-line2",
+        "chinese": "正好我今天下班早，咱们去喝咖啡吧。",
+        "pinyin": "Zhènghǎo wǒ jīntiān xiàbān zǎo, zánmen qù hē kāfēi ba.",
+        "translation": "It just so happens I get off work early today, let's go have coffee.",
+        "words": [
+          { "word": "正好", "pinyin": "zhènghǎo", "meaning": "just in time; just right" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l2-t2-line1",
+        "chinese": "你跟小李的关系怎么样？",
+        "pinyin": "Nǐ gēn Xiǎo Lǐ de guānxi zěnmeyàng?",
+        "translation": "How is your relationship with Xiao Li?",
+        "words": [
+          { "word": "关系", "pinyin": "guānxi", "meaning": "relationship; connection" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l2-gp1",
+        "title": "正好",
+        "description": "Used as an adjective (just right) or an adverb (happens to).",
+        "examples": [
+          { "chinese": "这双鞋大小正好。", "pinyin": "Zhè shuāng xié dàxiǎo zhènghǎo.", "translation": "The size of this pair of shoes is just right." }
+        ]
+      },
+      {
+        "id": "hsk4a-l2-gp2",
+        "title": "差不多",
+        "description": "Used to indicate that things are nearly the same or very close.",
+        "examples": [
+          { "chinese": "这两个词的意思差不多。", "pinyin": "Zhè liǎng gè cí de yìsi chàbuduō.", "translation": "The meanings of these two words are nearly the same." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 3,
+    "title": "HSK 4A Lesson 3 - 经理对我印象不错 (The manager has a good impression of me)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l3-t1-line1",
+        "chinese": "小林，去应聘那个公司的结果怎么样？",
+        "pinyin": "Xiǎolín, qù yìngpìn nàge gōngsī de jiéguǒ zěnmeyàng?",
+        "translation": "Xiao Lin, what was the result of your interview with that company?",
+        "words": [
+          { "word": "应聘", "pinyin": "yìngpìn", "meaning": "to apply for a job" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l3-t1-line2",
+        "chinese": "挺好的，经理对我印象不错。",
+        "pinyin": "Tǐng hǎo de, jīnglǐ duì wǒ yìnxiàng búcuò.",
+        "translation": "Pretty good, the manager had a good impression of me.",
+        "words": [
+          { "word": "挺", "pinyin": "tǐng", "meaning": "very; quite" },
+          { "word": "印象", "pinyin": "yìnxiàng", "meaning": "impression" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l3-t2-line1",
+        "chinese": "你面试的时候一定要有信心。",
+        "pinyin": "Nǐ miànshì de shíhou yídìng yào yǒu xìnxīn.",
+        "translation": "You must have confidence during the interview.",
+        "words": [
+          { "word": "信心", "pinyin": "xìnxīn", "meaning": "confidence" },
+          { "word": "能力", "pinyin": "nénglì", "meaning": "ability" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l3-gp1",
+        "title": "挺",
+        "description": "Used as an adverb meaning 'quite' or 'very', usually in the structure '挺 + Adj. + 的'.",
+        "examples": [
+          { "chinese": "他汉语说得挺好的。", "pinyin": "Tā Hànyǔ shuō de tǐng hǎo de.", "translation": "He speaks Chinese quite well." }
+        ]
+      },
+      {
+        "id": "hsk4a-l3-gp2",
+        "title": "本来",
+        "description": "Indicates that a situation should have been a certain way or refers to the original state.",
+        "examples": [
+          { "chinese": "我本来想去，但是突然有事。", "pinyin": "Wǒ běnlái xiǎng qù, dànshì tūrán yǒu shì.", "translation": "I originally wanted to go, but something came up." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 4,
+    "title": "HSK 4A Lesson 4 - 不要太着急赚钱 (Don't be in too much of a hurry to make money)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l4-t1-line1",
+        "chinese": "听说你又换工作了？",
+        "pinyin": "Tīngshuō nǐ yòu huàn gōngzuò le?",
+        "translation": "I heard you changed jobs again?",
+        "words": [
+          { "word": "换", "pinyin": "huàn", "meaning": "to change; to exchange" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l4-t2-line1",
+        "chinese": "赚钱不是最重要的，重要的是积累经验。",
+        "pinyin": "Zhuànqián bú shì zuì zhòngyào de, zhòngyào de shì jīlěi jīngyàn.",
+        "translation": "Making money isn't the most important thing; accumulating experience is.",
+        "words": [
+          { "word": "积累", "pinyin": "jīlěi", "meaning": "to accumulate" },
+          { "word": "经验", "pinyin": "jīngyàn", "meaning": "experience" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l4-gp1",
+        "title": "另外",
+        "description": "Used as a pronoun (the other) or a conjunction (besides/in addition).",
+        "examples": [
+          { "chinese": "另外，我还有一个建议。", "pinyin": "Lìngwài, wǒ hái yǒu yí gè jiànyì.", "translation": "In addition, I have one more suggestion." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 5,
+    "title": "HSK 4A Lesson 5 - 只买对的，不买贵的 (Only buy what is right, not what is expensive)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l5-t1-line1",
+        "chinese": "这款家具现在打八折，很便宜。",
+        "pinyin": "Zhè kuǎn jiājù xiànzài dǎ bā zhé, hěn piányi.",
+        "translation": "This furniture is 20% off now, it's very cheap.",
+        "words": [
+          { "word": "打折", "pinyin": "dǎzhé", "meaning": "to give a discount" },
+          { "word": "家具", "pinyin": "jiājù", "meaning": "furniture" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l5-t2-line1",
+        "chinese": "买东西不一定要买贵的，适合自己的才最好。",
+        "pinyin": "Mǎi dōngxi bù yídìng yào mǎi guì de, shìhé zìjǐ de cái zuì hǎo.",
+        "translation": "Buying things doesn't necessarily mean buying expensive ones; what suits you is best.",
+        "words": [
+          { "word": "适合", "pinyin": "shìhé", "meaning": "to suit; to fit" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l5-gp1",
+        "title": "肯定",
+        "description": "Can be used as an adjective (certain), an adverb (definitely), or a verb (to confirm).",
+        "examples": [
+          { "chinese": "他肯定会来的。", "pinyin": "Tā kěndìng huì lái de.", "translation": "He will definitely come." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 6,
+    "title": "HSK 4A Lesson 6 - 一分钱一分货 (You get what you pay for)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l6-t1-line1",
+        "chinese": "咱家的冰箱太旧了，换个新的吧。",
+        "pinyin": "Zán jiā de bīngxiāng tài jiù le, huàn gè xīn de ba.",
+        "translation": "Our refrigerator is too old, let's get a new one.",
+        "words": [
+          { "word": "冰箱", "pinyin": "bīngxiāng", "meaning": "refrigerator" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l6-t2-line1",
+        "chinese": "一分钱一分货，价格高的质量一般也好点儿。",
+        "pinyin": "Yì fēn qián yì fēn huò, jiàgé gāo de zhìliàng yìbān yě hǎo diǎnr.",
+        "translation": "You get what you pay for; higher-priced items usually have better quality.",
+        "words": [
+          { "word": "质量", "pinyin": "zhìliàng", "meaning": "quality" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l6-gp1",
+        "title": "既然",
+        "description": "Used to state a fact first and then draw a conclusion, often followed by '就', '也', or '还'.",
+        "examples": [
+          { "chinese": "既然你不想去，那就别去了。", "pinyin": "Jìrán nǐ bù xiǎng qù, nà jiù bié qù le.", "translation": "Since you don't want to go, then don't go." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 7,
+    "title": "HSK 4A Lesson 7 - 最好的医生是自己 (The best doctor is yourself)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l7-t1-line1",
+        "chinese": "你怎么了？身体不舒服吗？",
+        "pinyin": "Nǐ zěnme le? Shēntǐ bù shūfu ma?",
+        "translation": "What's wrong? Are you not feeling well?",
+        "words": []
+      },
+      {
+        "lineId": "hsk4a-l7-t2-line1",
+        "chinese": "为了健康，我们应该养成良好的生活习惯。",
+        "pinyin": "Wèile jiànkāng, wǒmen yīnggāi yǎngchéng liánghǎo de shēnghuó xíguàn.",
+        "translation": "For the sake of health, we should develop good living habits.",
+        "words": [
+          { "word": "养成", "pinyin": "yǎngchéng", "meaning": "to develop; to form" },
+          { "word": "习惯", "pinyin": "xíguàn", "meaning": "habit" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l7-gp1",
+        "title": "由于",
+        "description": "Used as a conjunction to indicate a cause, similar to '因为' but more formal.",
+        "examples": [
+          { "chinese": "由于天气原因，航班推迟了。", "pinyin": "Yóuyú tiānqì yuányīn, hángbān tuīchí le.", "translation": "Due to weather reasons, the flight was delayed." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 8,
+    "title": "HSK 4A Lesson 8 - 生活中不缺少美 (Life is not short of beauty)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l8-t1-line1",
+        "chinese": "你觉得这次旅行怎么样？",
+        "pinyin": "Nǐ juéde zhè cì lǚxíng zěnmeyàng?",
+        "translation": "What did you think of this trip?",
+        "words": [
+          { "word": "旅行", "pinyin": "lǚxíng", "meaning": "to travel" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l8-t2-line1",
+        "chinese": "只要我们用心发现，生活中到处都是美。",
+        "pinyin": "Zhǐyào wǒmen yòngxīn fāxiàn, shēnghuó zhōng dàochù dōu shì měi.",
+        "translation": "As long as we observe with our hearts, beauty is everywhere in life.",
+        "words": [
+          { "word": "到处", "pinyin": "dàochù", "meaning": "everywhere" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l8-gp1",
+        "title": "只要",
+        "description": "A conjunction indicating a necessary condition ('as long as'). Often used with '就'.",
+        "examples": [
+          { "chinese": "只要努力，就能成功。", "pinyin": "Zhǐyào nǔlì, jiù néng chénggōng.", "translation": "As long as you work hard, you can succeed." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 9,
+    "title": "HSK 4A Lesson 9 - 阳光总在风雨后 (Sunshine always comes after the rain)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l9-t1-line1",
+        "chinese": "这条路怎么这么难走啊？",
+        "pinyin": "Zhè tiáo lù zěnme zhème nán zǒu a?",
+        "translation": "Why is this road so difficult to walk on?",
+        "words": [
+          { "word": "困难", "pinyin": "kùnnan", "meaning": "difficulty; difficult" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l9-t2-line1",
+        "chinese": "坚持下去，阳光总在风雨后。",
+        "pinyin": "Jiānchí xiàqù, yángguāng zǒng zài fēngyǔ hòu.",
+        "translation": "Keep persevering; sunshine always comes after the rain.",
+        "words": [
+          { "word": "坚持", "pinyin": "jiānchí", "meaning": "to persist; to insist" },
+          { "word": "成功", "pinyin": "chénggōng", "meaning": "success; to succeed" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l9-gp1",
+        "title": "……使……",
+        "description": "Used as a causative verb meaning 'to make' or 'to cause', similar to '让' but more formal.",
+        "examples": [
+          { "chinese": "成功使他变得更自信。", "pinyin": "Chénggōng shǐ tā biàn de gèng zìxìn.", "translation": "Success made him more confident." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 4,
+    "lessonNumber": 10,
+    "title": "HSK 4A Lesson 10 - 幸福的标准 (The standards of happiness)",
+    "lines": [
+      {
+        "lineId": "hsk4a-l10-t1-line1",
+        "chinese": "你觉得什么是幸福？",
+        "pinyin": "Nǐ juéde shénme shì xìngfú?",
+        "translation": "What do you think happiness is?",
+        "words": [
+          { "word": "幸福", "pinyin": "xìngfú", "meaning": "happiness; happy" }
+        ]
+      },
+      {
+        "lineId": "hsk4a-l10-t2-line1",
+        "chinese": "幸福没有统一的标准，关键是你的心情。",
+        "pinyin": "Xìngfú méiyǒu tǒngyī de biāozhǔn, guānjiàn shì nǐ de xīnqíng.",
+        "translation": "There is no single standard for happiness; the key is your state of mind.",
+        "words": [
+          { "word": "标准", "pinyin": "biāozhǔn", "meaning": "standard" },
+          { "word": "关键", "pinyin": "guānjiàn", "meaning": "key; crucial" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk4a-l10-gp1",
+        "title": "通过",
+        "description": "Can be used as a verb (to pass through) or a preposition (by means of/through).",
+        "examples": [
+          { "chinese": "通过努力，他通过了考试。", "pinyin": "Tōngguò nǔlì, tā tōngguò le kǎoshì.", "translation": "Through hard work, he passed the exam." }
+        ]
+      }
+    ]
+  }
+]

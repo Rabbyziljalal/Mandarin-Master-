@@ -1,0 +1,459 @@
+[
+  {
+    "hskLevel": 3,
+    "lessonNumber": 11,
+    "title": "HSK 3 Lesson 11 - 别忘了把空调关了 (Don't forget to turn off the air conditioner)",
+    "lines": [
+      {
+        "lineId": "hsk3-l11-t1-line1",
+        "chinese": "我要去超市，你跟我一起去吗？",
+        "pinyin": "Wǒ yào qù chāoshì, nǐ gēn wǒ yìqǐ qù ma?",
+        "translation": "I'm going to the supermarket, are you coming with me?",
+        "words": [
+          { "word": "超市", "pinyin": "chāoshì", "meaning": "supermarket" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l11-t1-line2",
+        "chinese": "我不去了，你买点儿果汁吧。",
+        "pinyin": "Wǒ bú qù le, nǐ mǎidiǎnr guǒzhī ba.",
+        "translation": "I'm not going; buy some fruit juice.",
+        "words": [
+          { "word": "果汁", "pinyin": "guǒzhī", "meaning": "fruit juice" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l11-t2-line1",
+        "chinese": "别忘了把空调关了。",
+        "pinyin": "Bié wàngle bǎ kōngtiáo guān le.",
+        "translation": "Don't forget to turn off the air conditioner.",
+        "words": [
+          { "word": "空调", "pinyin": "kōngtiáo", "meaning": "air conditioner" },
+          { "word": "关", "pinyin": "guān", "meaning": "to close; to turn off" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l11-t3-line1",
+        "chinese": "你把护照放进包里了吗？",
+        "pinyin": "Nǐ bǎ hùzhào fàng jìn bāo li ma?",
+        "translation": "Did you put the passport in the bag?",
+        "words": [
+          { "word": "护照", "pinyin": "hùzhào", "meaning": "passport" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l11-gp1",
+        "title": "\u0022把\u0022字句 (1) (The \u0022把\u0022 Sentence 1)",
+        "description": "Used when an action is applied to a specific object, resulting in a change or a specific result. Structure: Subj. + 把 + Obj. + V + 其他成分.",
+        "examples": [
+          { "chinese": "请把衣服洗了。", "pinyin": "Qǐng bǎ yīfu xǐ le.", "translation": "Please wash the clothes." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 12,
+    "title": "HSK 3 Lesson 12 - 把重要的东西放在我这儿吧 (Leave the important things with me)",
+    "lines": [
+      {
+        "lineId": "hsk3-l12-t1-line1",
+        "chinese": "今天怎么这么多作业？",
+        "pinyin": "Jīntiān zěnme zhème duō zuòyè?",
+        "translation": "Why is there so much homework today?",
+        "words": []
+      },
+      {
+        "lineId": "hsk3-l12-t2-line1",
+        "chinese": "把重要的东西放在我这儿吧。",
+        "pinyin": "Bǎ zhòngyào de dōngxi fàng zài wǒ zhèr ba.",
+        "translation": "Leave the important things with me.",
+        "words": [
+          { "word": "重要", "pinyin": "zhòngyào", "meaning": "important" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l12-t3-line1",
+        "chinese": "你把太阳镜放哪儿了？",
+        "pinyin": "Nǐ bǎ tàiyángjìng fàng nǎr le?",
+        "translation": "Where did you put the sunglasses?",
+        "words": [
+          { "word": "太阳镜", "pinyin": "tàiyángjìng", "meaning": "sunglasses" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l12-gp1",
+        "title": "\u0022把\u0022字句 (2) (The \u0022把\u0022 Sentence 2)",
+        "description": "Used when an action changes the location of an object. Structure: Subj. + 把 + Obj. + V + 在/到/给 + Place/Person.",
+        "examples": [
+          { "chinese": "我把照片放在桌子上了。", "pinyin": "Wǒ bǎ zhàopiàn fàng zài zhuōzi shang le.", "translation": "I put the photo on the table." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 13,
+    "title": "HSK 3 Lesson 13 - 我是走回来的 (I walked back)",
+    "lines": [
+      {
+        "lineId": "hsk3-l13-t1-line1",
+        "chinese": "你怎么还没回来？",
+        "pinyin": "Nǐ zěnme hái méi huílái?",
+        "translation": "Why haven't you come back yet?",
+        "words": []
+      },
+      {
+        "lineId": "hsk3-l13-t1-line2",
+        "chinese": "我正在路上的，我是走回来的。",
+        "pinyin": "Wǒ zhèngzài lù shang de, wǒ shì zǒu huílái de.",
+        "translation": "I'm on my way; I walked back.",
+        "words": [
+          { "word": "终于", "pinyin": "zhōngyú", "meaning": "finally; at last" },
+          { "word": "爷爷", "pinyin": "yéye", "meaning": "paternal grandfather" },
+          { "word": "奶奶", "pinyin": "nǎinai", "meaning": "paternal grandmother" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l13-t2-line1",
+        "chinese": "你看见我的衬衫了吗？",
+        "pinyin": "Nǐ kànjiàn wǒ de chènshān le ma?",
+        "translation": "Have you seen my shirt?",
+        "words": [
+          { "word": "礼物", "pinyin": "lǐwù", "meaning": "gift; present" },
+          { "word": "遇到", "pinyin": "yùdào", "meaning": "to meet; to run into" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l13-t3-line1",
+        "chinese": "你怎么带了这么多东西？",
+        "pinyin": "Nǐ zěnme dài le zhème duō dōngxi?",
+        "translation": "How come you brought so many things?",
+        "words": [
+          { "word": "一边……一边……", "pinyin": "yìbiān... yìbiān...", "meaning": "doing two things at the same time" },
+          { "word": "过去", "pinyin": "guòqù", "meaning": "past; to pass by" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l13-t4-line1",
+        "chinese": "爷爷年轻的时候，每天都一边喝茶一边看报纸。",
+        "pinyin": "Yéye niánqīng de shíhou, měitiān dōu yìbiān hē chá yìbiān kàn bàozhǐ.",
+        "translation": "When Grandfather was young, he drank tea and read the newspaper every day.",
+        "words": [
+          { "word": "一般", "pinyin": "yìbān", "meaning": "general; ordinary; usually" },
+          { "word": "愿意", "pinyin": "yuànyì", "meaning": "to be willing" },
+          { "word": "起来", "pinyin": "qǐlái", "meaning": "to get up; (after a verb) upward movement" },
+          { "word": "应该", "pinyin": "yīnggāi", "meaning": "should" },
+          { "word": "生活", "pinyin": "shēnghuó", "meaning": "life" },
+          { "word": "校长", "pinyin": "xiàozhǎng", "meaning": "principal; headmaster" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l13-gp1",
+        "title": "复合趋向补语 (Compound Complements of Direction)",
+        "description": "Formed by 'Verb + Directional Verb + 来/去' to indicate the direction of an action.",
+        "examples": [
+          { "chinese": "老师走进了教室来。", "pinyin": "Lǎoshī zǒu jìn le jiàoshì lái.", "translation": "The teacher walked into the classroom." }
+        ]
+      },
+      {
+        "id": "hsk3-l13-gp2",
+        "title": "\u0022一边……一边……\u0022",
+        "description": "Used to indicate two actions occurring simultaneously.",
+        "examples": [
+          { "chinese": "我喜欢一边喝咖啡一边看书。", "pinyin": "Wǒ xǐhuan yìbiān hē kāfēi yìbiān kàn shū.", "translation": "I like to drink coffee while reading a book." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 14,
+    "title": "HSK 3 Lesson 14 - 你把水果拿过来 (Bring the fruit over here)",
+    "lines": [
+      {
+        "lineId": "hsk3-l14-t1-line1",
+        "chinese": "你在看什么呢？",
+        "pinyin": "Nǐ zài kàn shénme ne?",
+        "translation": "What are you looking at?",
+        "words": [
+          { "word": "坏", "pinyin": "huài", "meaning": "broken; bad" },
+          { "word": "经常", "pinyin": "jīngcháng", "meaning": "often" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l14-t2-line1",
+        "chinese": "你把水果拿过来。",
+        "pinyin": "Nǐ bǎ shuǐguǒ ná guòlái.",
+        "translation": "Bring the fruit over here.",
+        "words": [
+          { "word": "扫地", "pinyin": "sǎodì", "meaning": "to sweep the floor" },
+          { "word": "洗澡", "pinyin": "xǐzǎo", "meaning": "to take a bath/shower" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l14-t3-line1",
+        "chinese": "你怎么把空调关了？",
+        "pinyin": "Nǐ zěnme bǎ kōngtiáo guān le?",
+        "translation": "Why did you turn off the air conditioner?",
+        "words": [
+          { "word": "节目", "pinyin": "jiémù", "meaning": "program; show" },
+          { "word": "月亮", "pinyin": "yuèliang", "meaning": "moon" },
+          { "word": "盘子", "pinyin": "pánzi", "meaning": "plate" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l14-t4-line1",
+        "chinese": "你要去哪儿？我送你吧。",
+        "pinyin": "Nǐ yào qù nǎr? Wǒ sòng nǐ ba.",
+        "translation": "Where are you going? Let me take you.",
+        "words": [
+          { "word": "刮风", "pinyin": "guāfēng", "meaning": "windy; to blow (wind)" },
+          { "word": "叔叔", "pinyin": "shūshu", "meaning": "uncle" },
+          { "word": "阿姨", "pinyin": "āyí", "meaning": "aunt" },
+          { "word": "故事", "pinyin": "gùshi", "meaning": "story" },
+          { "word": "声音", "pinyin": "shēngyīn", "meaning": "sound; voice" },
+          { "word": "菜单", "pinyin": "càidān", "meaning": "menu" },
+          { "word": "简单", "pinyin": "jiǎndān", "meaning": "simple" },
+          { "word": "香蕉", "pinyin": "xiāngjiāo", "meaning": "banana" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l14-gp1",
+        "title": "\u0022把\u0022字句 (3) (The \u0022把\u0022 Sentence 3)",
+        "description": "Used with compound directional complements. Structure: Subj. + 把 + Obj. + V + 上/下/进/出/回/过/起 + 来/去.",
+        "examples": [
+          { "chinese": "请把书拿出来。", "pinyin": "Qǐng bǎ shū ná chūlái.", "translation": "Please take out the book." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 15,
+    "title": "HSK 3 Lesson 15 - 其他都没什么问题 (The others are all fine)",
+    "lines": [
+      {
+        "lineId": "hsk3-l15-t1-line1",
+        "chinese": "这次考试你准备得怎么样了？",
+        "pinyin": "Zhè cì kǎoshì nǐ zhǔnbèi de zěnmeyàng le?",
+        "translation": "How is your preparation for this exam?",
+        "words": [
+          { "word": "除了", "pinyin": "chúle", "meaning": "besides; except" },
+          { "word": "习惯", "pinyin": "xíguàn", "meaning": "habit; to be used to" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l15-t2-line1",
+        "chinese": "除了这个，其他都没什么问题。",
+        "pinyin": "Chúle zhège, qítā dōu méishénme wèntí.",
+        "translation": "Except for this one, the others are all fine.",
+        "words": [
+          { "word": "举行", "pinyin": "jǔxíng", "meaning": "to hold (a meeting/event)" },
+          { "word": "世界", "pinyin": "shìjiè", "meaning": "world" },
+          { "word": "街道", "pinyin": "jiēdào", "meaning": "street" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l15-t3-line1",
+        "chinese": "你觉得这里的环境怎么样？",
+        "pinyin": "Nǐ juéde zhèlǐ de huánjìng zěnmeyàng?",
+        "translation": "What do you think of the environment here?",
+        "words": [
+          { "word": "各", "pinyin": "gè", "meaning": "each; every" },
+          { "word": "地方", "pinyin": "dìfang", "meaning": "place" }
+        ]
+      },
+      {
+        "lineId": "hsk3-l15-t4-line1",
+        "chinese": "中国有很多传统节日。",
+        "pinyin": "Zhōngguó yǒu hěnduō chuántǒng jiérì.",
+        "translation": "China has many traditional festivals.",
+        "words": [
+          { "word": "文化", "pinyin": "wénhuà", "meaning": "culture" },
+          { "word": "节日", "pinyin": "jiérì", "meaning": "festival" },
+          { "word": "结束", "pinyin": "jiéshù", "meaning": "to end; to finish" },
+          { "word": "校长", "pinyin": "xiàozhǎng", "meaning": "principal" },
+          { "word": "附近", "pinyin": "fùjìn", "meaning": "nearby" },
+          { "word": "层", "pinyin": "céng", "meaning": "floor; layer" },
+          { "word": "锻炼", "pinyin": "duànliàn", "meaning": "to exercise" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l15-gp1",
+        "title": "The Structure \u0022除了……以外, 都/还/也……\u0022",
+        "description": "Used to indicate exclusion ('except for') or inclusion ('in addition to').",
+        "examples": [
+          { "chinese": "除了这道题, 我都做了。", "pinyin": "Chúle zhè dào tí, wǒ dōu zuò le.", "translation": "Except for this question, I did them all." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 16,
+    "title": "HSK 3 Lesson 16 - 我现在累得拿起笔来就能睡着 (I am so tired that I could sleep as soon as I pick up a pen)",
+    "lines": [
+      {
+        "lineId": "hsk3-l16-t1-line1",
+        "chinese": "你怎么还不睡觉？",
+        "pinyin": "Nǐ zěnme hái bú shuìjiào?",
+        "translation": "Why aren't you sleeping yet?",
+        "words": []
+      },
+      {
+        "lineId": "hsk3-l16-t1-line2",
+        "chinese": "我现在累得拿起笔来就能睡着。",
+        "pinyin": "Wǒ xiànzài lèi de ná qǐ bǐ lái jiù néng shuìzháo.",
+        "translation": "I am so tired now that I could fall asleep as soon as I pick up a pen.",
+        "words": [
+          { "word": "累", "pinyin": "lèi", "meaning": "tired" },
+          { "word": "睡着", "pinyin": "shuìzháo", "meaning": "to fall asleep" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l16-gp1",
+        "title": "程度补语 (Complement of Degree)",
+        "description": "Used to describe the state or degree of an action or quality. Structure: Adj/V + 得 + Phrase.",
+        "examples": [
+          { "chinese": "他高兴得跳了起来。", "pinyin": "Tā gāoxìng de tiào le qǐlái.", "translation": "He was so happy that he jumped up." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 17,
+    "title": "HSK 3 Lesson 17 - 谁都有办法看好你的病 (Everybody has a way to cure your illness)",
+    "lines": [
+      {
+        "lineId": "hsk3-l17-t1-line1",
+        "chinese": "我的耳朵有点儿疼。",
+        "pinyin": "Wǒ de ěrduo yǒudiǎnr téng.",
+        "translation": "My ear hurts a little.",
+        "words": [{ "word": "耳朵", "pinyin": "ěrduo", "meaning": "ear" }]
+      },
+      {
+        "lineId": "hsk3-l17-t2-line1",
+        "chinese": "谁都有办法看好你的病。",
+        "pinyin": "Shéi dōu yǒu bànfǎ kànhǎo nǐ de bìng.",
+        "translation": "Everybody has a way to cure your illness.",
+        "words": [
+          { "word": "办法", "pinyin": "bànfǎ", "meaning": "method; way" },
+          { "word": "生病", "pinyin": "shēngbìng", "meaning": "to fall ill" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l17-gp1",
+        "title": "疑问代词表示任指 (Interrogative Pronouns for Universal Inclusion)",
+        "description": "Interrogative pronouns like 'shéi' (who) or 'shénme' (what) combined with 'dōu/yě' mean 'everyone' or 'everything'.",
+        "examples": [
+          { "chinese": "谁都喜欢他。", "pinyin": "Shéi dōu xǐhuan tā.", "translation": "Everybody likes him." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 18,
+    "title": "HSK 3 Lesson 18 - 我相信他们会同意的 (I believe they will agree)",
+    "lines": [
+      {
+        "lineId": "hsk3-l18-t1-line1",
+        "chinese": "你觉得他们会同意吗？",
+        "pinyin": "Nǐ juéde tāmen huì tóngyì ma?",
+        "translation": "Do you think they will agree?",
+        "words": [{ "word": "同意", "pinyin": "tóngyì", "meaning": "to agree" }]
+      },
+      {
+        "lineId": "hsk3-l18-t1-line2",
+        "chinese": "我相信他们会同意的。",
+        "pinyin": "Wǒ xiāngxìn tāmen huì tóngyì de.",
+        "translation": "I believe they will agree.",
+        "words": [{ "word": "相信", "pinyin": "xiāngxìn", "meaning": "to believe" }]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l18-gp1",
+        "title": "Using \u0022...de\u0022 for Emphasis/Certainty",
+        "description": "Used at the end of a sentence to indicate a strong tone of certainty or affirmation.",
+        "examples": [
+          { "chinese": "他会回来的。", "pinyin": "Tā huì huílái de.", "translation": "He will come back." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 19,
+    "title": "HSK 3 Lesson 19 - 你没看出来吗 (Didn't you recognize it)",
+    "lines": [
+      {
+        "lineId": "hsk3-l19-t1-line1",
+        "chinese": "你没看出来吗？这是我画的。",
+        "pinyin": "Nǐ méi kàn chūlái ma? Zhè shì wǒ huà de.",
+        "translation": "Didn't you recognize it? I painted this.",
+        "words": [{ "word": "画", "pinyin": "huà", "meaning": "to draw; painting" }]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l19-gp1",
+        "title": "Extended Uses of Directional Complements",
+        "description": "\u0022出来\u0022 can be used to indicate recognition or discovery through an action.",
+        "examples": [
+          { "chinese": "我听出来了，这是他的声音。", "pinyin": "Wǒ tīng chūlái le, zhè shì tā de shēngyīn.", "translation": "I can tell (by listening); this is his voice." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 3,
+    "lessonNumber": 20,
+    "title": "HSK 3 Lesson 20 - 我被他影响了 (I was influenced by him)",
+    "lines": [
+      {
+        "lineId": "hsk3-l20-t1-line1",
+        "chinese": "你为什么喜欢学习汉语？",
+        "pinyin": "Nǐ wèishénme xǐhuan xuéxí Hànyǔ?",
+        "translation": "Why do you like studying Chinese?",
+        "words": []
+      },
+      {
+        "lineId": "hsk3-l20-t1-line2",
+        "chinese": "我被他影响了。",
+        "pinyin": "Wǒ bèi tā yǐngxiǎng le.",
+        "translation": "I was influenced by him.",
+        "words": [
+          { "word": "被", "pinyin": "bèi", "meaning": "by (passive marker)" },
+          { "word": "影响", "pinyin": "yǐngxiǎng", "meaning": "influence; to affect" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk3-l20-gp1",
+        "title": "The \u0022bèi\u0022 Sentence",
+        "description": "Used to form passive sentences. Structure: Receiver + 被 + Doer + V + 其他成分.",
+        "examples": [
+          { "chinese": "我的蛋糕被弟弟吃了。", "pinyin": "Wǒ de dàngāo bèi dìdi chī le.", "translation": "My cake was eaten by my younger brother." }
+        ]
+      }
+    ]
+  }
+]

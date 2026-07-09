@@ -1,0 +1,2494 @@
+[
+  {
+    "hskLevel": 2,
+    "lessonNumber": 1,
+    "title": "九月去北京旅游最好 — September is the best time to visit Beijing",
+    "lines": [
+      {
+        "lineId": "hsk2-l1-t1-line1",
+        "chinese": "我要去北京旅游，你觉得什么时候去最好？",
+        "pinyin": "Wǒ yào qù Běijīng lǚyóu, nǐ juéde shénme shíhou qù zuì hǎo?",
+        "translation": "I'm going to Beijing for a trip. When do you think is the best time to go?",
+        "words": [
+          { "word": "要", "pinyin": "yào", "meaning": "to want, to need" },
+          { "word": "旅游", "pinyin": "lǚyóu", "meaning": "travel, trip" },
+          { "word": "觉得", "pinyin": "juéde", "meaning": "to think, to feel" },
+          { "word": "最", "pinyin": "zuì", "meaning": "most, to the highest degree" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t1-line2",
+        "chinese": "九月去北京旅游最好。",
+        "pinyin": "Jiǔyuè qù Běijīng lǚyóu zuì hǎo.",
+        "translation": "September is the best time to visit Beijing.",
+        "words": [
+          { "word": "九月", "pinyin": "jiǔyuè", "meaning": "September" },
+          { "word": "最", "pinyin": "zuì", "meaning": "most, to the highest degree" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t1-line3",
+        "chinese": "为什么？",
+        "pinyin": "Wèishénme?",
+        "translation": "Why?",
+        "words": [
+          { "word": "为什么", "pinyin": "wèishénme", "meaning": "why" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t1-line4",
+        "chinese": "因为九月的北京天气不冷也不热。",
+        "pinyin": "Yīnwèi jiǔyuè de Běijīng tiānqì bù lěng yě bú rè.",
+        "translation": "Because the weather in Beijing in September is neither cold nor hot.",
+        "words": [
+          { "word": "因为", "pinyin": "yīnwèi", "meaning": "because" },
+          { "word": "也", "pinyin": "yě", "meaning": "also, too" },
+          { "word": "冷", "pinyin": "lěng", "meaning": "cold" },
+          { "word": "热", "pinyin": "rè", "meaning": "hot" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t2-line1",
+        "chinese": "你喜欢什么运动？",
+        "pinyin": "Nǐ xǐhuan shénme yùndòng?",
+        "translation": "What sport do you like?",
+        "words": [
+          { "word": "运动", "pinyin": "yùndòng", "meaning": "sport, exercise" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t2-line2",
+        "chinese": "我最喜欢踢足球。",
+        "pinyin": "Wǒ zuì xǐhuan tī zúqiú.",
+        "translation": "I like playing soccer the most.",
+        "words": [
+          { "word": "最", "pinyin": "zuì", "meaning": "most" },
+          { "word": "踢足球", "pinyin": "tī zúqiú", "meaning": "play soccer" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t2-line3",
+        "chinese": "下午我们一起去踢足球吧。",
+        "pinyin": "Xiàwǔ wǒmen yìqǐ qù tī zúqiú ba.",
+        "translation": "Let's go play soccer together this afternoon.",
+        "words": [
+          { "word": "一起", "pinyin": "yìqǐ", "meaning": "together" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t2-line4",
+        "chinese": "好啊。",
+        "pinyin": "Hǎo a.",
+        "translation": "Okay.",
+        "words": [
+          { "word": "好", "pinyin": "hǎo", "meaning": "good, okay" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t3-line1",
+        "chinese": "我们要不要买几个新的椅子？",
+        "pinyin": "Wǒmen yào bú yào mǎi jǐ ge xīn de yǐzi?",
+        "translation": "Should we buy a few new chairs?",
+        "words": [
+          { "word": "要", "pinyin": "yào", "meaning": "to want, to need" },
+          { "word": "新", "pinyin": "xīn", "meaning": "new" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t3-line2",
+        "chinese": "好啊。什么时候去买？",
+        "pinyin": "Hǎo a. Shénme shíhou qù mǎi?",
+        "translation": "Okay. When shall we go buy them?",
+        "words": [
+          { "word": "什么时候", "pinyin": "shénme shíhou", "meaning": "when" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t3-line3",
+        "chinese": "明天下午怎么样？你一点能回来吗？",
+        "pinyin": "Míngtiān xiàwǔ zěnmeyàng? Nǐ yì diǎn néng huílái ma?",
+        "translation": "How about tomorrow afternoon? Can you be back at one o'clock?",
+        "words": [
+          { "word": "明天", "pinyin": "míngtiān", "meaning": "tomorrow" },
+          { "word": "怎么样", "pinyin": "zěnmeyàng", "meaning": "how about, how is it" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t3-line4",
+        "chinese": "能回来。",
+        "pinyin": "Néng huílái.",
+        "translation": "I can.",
+        "words": [
+          { "word": "能", "pinyin": "néng", "meaning": "can, able to" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t4-line1",
+        "chinese": "桌子下面有个猫。",
+        "pinyin": "Zhuōzi xiàmiàn yǒu ge māo.",
+        "translation": "There is a cat under the table.",
+        "words": [
+          { "word": "桌子", "pinyin": "zhuōzi", "meaning": "table" },
+          { "word": "下面", "pinyin": "xiàmiàn", "meaning": "under, below" },
+          { "word": "猫", "pinyin": "māo", "meaning": "cat" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t4-line2",
+        "chinese": "那是我的猫，它叫花花。",
+        "pinyin": "Nà shì wǒ de māo, tā jiào Huāhua.",
+        "translation": "That's my cat; its name is Huahua.",
+        "words": [
+          { "word": "它", "pinyin": "tā", "meaning": "it" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t4-line3",
+        "chinese": "它很漂亮。",
+        "pinyin": "Tā hěn piàoliang.",
+        "translation": "It is very beautiful.",
+        "words": [
+          { "word": "漂亮", "pinyin": "piàoliang", "meaning": "beautiful" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t4-line4",
+        "chinese": "是啊，我觉得它的眼睛最漂亮。",
+        "pinyin": "Shì a, wǒ juéde tā de yǎnjing zuì piàoliang.",
+        "translation": "Yes, I think its eyes are the most beautiful.",
+        "words": [
+          { "word": "眼睛", "pinyin": "yǎnjing", "meaning": "eye" },
+          { "word": "觉得", "pinyin": "juéde", "meaning": "to think, to feel" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t4-line5",
+        "chinese": "它多大了？",
+        "pinyin": "Tā duō dà le?",
+        "translation": "How old is it?",
+        "words": [
+          { "word": "多大", "pinyin": "duō dà", "meaning": "how old, how big" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l1-t4-line6",
+        "chinese": "六个多月。",
+        "pinyin": "Liù ge duō yuè.",
+        "translation": "More than six months.",
+        "words": [
+          { "word": "多", "pinyin": "duō", "meaning": "more than, over" },
+          { "word": "月", "pinyin": "yuè", "meaning": "month" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l1-gp1",
+        "title": "Superlative Adverb 最 (zuì) — the most",
+        "description": "最 is placed before an adjective or a psychological verb to form the superlative. It means 'the most' or '-est'.",
+        "examples": [
+          {
+            "chinese": "九月去北京旅游最好。",
+            "pinyin": "Jiǔyuè qù Běijīng lǚyóu zuì hǎo.",
+            "translation": "September is the best time to visit Beijing."
+          },
+          {
+            "chinese": "我最喜欢踢足球。",
+            "pinyin": "Wǒ zuì xǐhuan tī zúqiú.",
+            "translation": "I like playing soccer the most."
+          }
+        ]
+      },
+      {
+        "id": "hsk2-l1-gp2",
+        "title": "Approximate Numbers with 几 (jǐ)",
+        "description": "几 followed by a measure word indicates an indefinite small number (less than ten). It means 'a few' or 'several'.",
+        "examples": [
+          {
+            "chinese": "我们要不要买几个新的椅子？",
+            "pinyin": "Wǒmen yào bú yào mǎi jǐ ge xīn de yǐzi?",
+            "translation": "Should we buy a few new chairs?"
+          },
+          {
+            "chinese": "这里有几个杯子。",
+            "pinyin": "Zhèlǐ yǒu jǐ ge bēizi.",
+            "translation": "There are a few cups here."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 2,
+    "title": "我每天六点起床 — I get up at six every day",
+    "lines": [
+      {
+        "lineId": "hsk2-l2-t1-line1",
+        "chinese": "你很少生病，是不是喜欢运动？",
+        "pinyin": "Nǐ hěn shǎo shēngbìng, shì bú shì xǐhuan yùndòng?",
+        "translation": "You seldom get sick. Do you like sports?",
+        "words": [
+          { "word": "生病", "pinyin": "shēngbìng", "meaning": "to fall ill" },
+          { "word": "运动", "pinyin": "yùndòng", "meaning": "sport, exercise" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t1-line2",
+        "chinese": "是啊，我每天早上都要出去跑步。",
+        "pinyin": "Shì a, wǒ měitiān zǎoshang dōu yào chūqu pǎobù.",
+        "translation": "Yes, I go out for a run every morning.",
+        "words": [
+          { "word": "每", "pinyin": "měi", "meaning": "every, each" },
+          { "word": "早上", "pinyin": "zǎoshang", "meaning": "morning" },
+          { "word": "跑步", "pinyin": "pǎobù", "meaning": "to run, to jog" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t1-line3",
+        "chinese": "你每天几点起床？",
+        "pinyin": "Nǐ měitiān jǐ diǎn qǐchuáng?",
+        "translation": "What time do you get up every day?",
+        "words": [
+          { "word": "起床", "pinyin": "qǐchuáng", "meaning": "to get up" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t1-line4",
+        "chinese": "我每天六点起床。",
+        "pinyin": "Wǒ měitiān liù diǎn qǐchuáng.",
+        "translation": "I get up at six every day.",
+        "words": [
+          { "word": "每天", "pinyin": "měitiān", "meaning": "every day" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t2-line1",
+        "chinese": "吃药了吗？现在身体怎么样？",
+        "pinyin": "Chī yào le ma? Xiànzài shēntǐ zěnmeyàng?",
+        "translation": "Have you taken your medicine? How is your health now?",
+        "words": [
+          { "word": "药", "pinyin": "yào", "meaning": "medicine" },
+          { "word": "身体", "pinyin": "shēntǐ", "meaning": "body, health" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t2-line2",
+        "chinese": "吃了。现在好多了。",
+        "pinyin": "Chī le. Xiànzài hǎo duō le.",
+        "translation": "I have. It's much better now.",
+        "words": [
+          { "word": "多", "pinyin": "duō", "meaning": "much, many" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t2-line3",
+        "chinese": "什么时候能出院？",
+        "pinyin": "Shénme shíhou néng chūyuàn?",
+        "translation": "When can you leave the hospital?",
+        "words": [
+          { "word": "出院", "pinyin": "chūyuàn", "meaning": "to leave hospital" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t2-line4",
+        "chinese": "医生说下个星期。",
+        "pinyin": "Yīshēng shuō xià ge xīngqī.",
+        "translation": "The doctor says next week.",
+        "words": [
+          { "word": "医生", "pinyin": "yīshēng", "meaning": "doctor" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t3-line1",
+        "chinese": "大卫今年多大？",
+        "pinyin": "Dàwèi jīnnián duō dà?",
+        "translation": "How old is David this year?",
+        "words": [
+          { "word": "多大", "pinyin": "duō dà", "meaning": "how old (interrogative)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t3-line2",
+        "chinese": "二十多岁。",
+        "pinyin": "Èrshí duō suì.",
+        "translation": "More than twenty years old.",
+        "words": [
+          { "word": "多", "pinyin": "duō", "meaning": "more than (approximate)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t3-line3",
+        "chinese": "他多高？",
+        "pinyin": "Tā duō gāo?",
+        "translation": "How tall is he?",
+        "words": [
+          { "word": "高", "pinyin": "gāo", "meaning": "tall" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t3-line4",
+        "chinese": "一米八几。",
+        "pinyin": "Yì mǐ bā jǐ.",
+        "translation": "More than 1.8 meters.",
+        "words": [
+          { "word": "米", "pinyin": "mǐ", "meaning": "meter" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t3-line5",
+        "chinese": "你怎么知道这么多？",
+        "pinyin": "Nǐ zěnme zhīdào zhème duō?",
+        "translation": "How do you know so much?",
+        "words": [
+          { "word": "知道", "pinyin": "zhīdào", "meaning": "to know" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t3-line6",
+        "chinese": "他是我同学。",
+        "pinyin": "Tā shì wǒ tóngxué.",
+        "translation": "He is my classmate.",
+        "words": [
+          { "word": "同学", "pinyin": "tóngxué", "meaning": "classmate" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t4-line1",
+        "chinese": "张老师星期六也不休息啊？",
+        "pinyin": "Zhāng lǎoshī xīngqīliù yě bù xiūxi a?",
+        "translation": "Doesn't Teacher Zhang rest on Saturdays either?",
+        "words": [
+          { "word": "休息", "pinyin": "xiūxi", "meaning": "to rest" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t4-line2",
+        "chinese": "是啊，他这几天很忙，没有时间休息。",
+        "pinyin": "Shì a, tā zhè jǐ tiān hěn máng, méiyǒu shíjiān xiūxi.",
+        "translation": "Yes, he has been very busy these days and has no time to rest.",
+        "words": [
+          { "word": "忙", "pinyin": "máng", "meaning": "busy" },
+          { "word": "时间", "pinyin": "shíjiān", "meaning": "time" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t4-line3",
+        "chinese": "那会很累吧？",
+        "pinyin": "Nà huì hěn lèi ba?",
+        "translation": "That must be very tiring.",
+        "words": [
+          { "word": "累", "pinyin": "lèi", "meaning": "tired" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l2-t4-line4",
+        "chinese": "他每天回来都很累。",
+        "pinyin": "Tā měitiān huílái dōu hěn lèi.",
+        "translation": "He is very tired every day when he returns.",
+        "words": [
+          { "word": "每天", "pinyin": "měitiān", "meaning": "every day" },
+          { "word": "回来", "pinyin": "huílái", "meaning": "to come back" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l2-gp1",
+        "title": "Interrogative Pronoun 多 (duō) — How + adjective",
+        "description": "多 placed before an adjective asks about the degree of that quality. E.g., 多大 (how old), 多高 (how tall), 多长 (how long).",
+        "examples": [
+          {
+            "chinese": "大卫今年多大？",
+            "pinyin": "Dàwèi jīnnián duō dà?",
+            "translation": "How old is David this year?"
+          },
+          {
+            "chinese": "他多高？",
+            "pinyin": "Tā duō gāo?",
+            "translation": "How tall is he?"
+          }
+        ]
+      },
+      {
+        "id": "hsk2-l2-gp2",
+        "title": "Approximate Number 多 (duō) — more than",
+        "description": "多 placed after a numeral-measure word phrase indicates a number slightly larger than the stated amount.",
+        "examples": [
+          {
+            "chinese": "二十多岁。",
+            "pinyin": "Èrshí duō suì.",
+            "translation": "More than twenty years old."
+          },
+          {
+            "chinese": "他这几天很忙。",
+            "pinyin": "Tā zhè jǐ tiān hěn máng.",
+            "translation": "He has been very busy these few days."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 3,
+    "title": "左边那个红色的是我的 — The red one on the left is mine",
+    "lines": [
+      {
+        "lineId": "hsk2-l3-t1-line1",
+        "chinese": "这块手表是你的吗？",
+        "pinyin": "Zhè kuài shǒubiǎo shì nǐ de ma?",
+        "translation": "Is this watch yours?",
+        "words": [
+          { "word": "手表", "pinyin": "shǒubiǎo", "meaning": "wristwatch" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t1-line2",
+        "chinese": "不是我的。是我爸爸的。",
+        "pinyin": "Bú shì wǒ de. Shì wǒ bàba de.",
+        "translation": "It's not mine. It's my father's.",
+        "words": [
+          { "word": "爸爸", "pinyin": "bàba", "meaning": "father, dad" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t1-line3",
+        "chinese": "多少钱买的？",
+        "pinyin": "Duōshao qián mǎi de?",
+        "translation": "How much did it cost?",
+        "words": [
+          { "word": "多少", "pinyin": "duōshao", "meaning": "how much, how many" },
+          { "word": "钱", "pinyin": "qián", "meaning": "money" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t1-line4",
+        "chinese": "三千多块。",
+        "pinyin": "Sānqiān duō kuài.",
+        "translation": "More than three thousand yuan.",
+        "words": [
+          { "word": "千", "pinyin": "qiān", "meaning": "thousand" },
+          { "word": "块", "pinyin": "kuài", "meaning": "yuan (colloq.)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t2-line1",
+        "chinese": "这是今天早上的报纸吗？",
+        "pinyin": "Zhè shì jīntiān zǎoshang de bàozhǐ ma?",
+        "translation": "Is this this morning's newspaper?",
+        "words": [
+          { "word": "报纸", "pinyin": "bàozhǐ", "meaning": "newspaper" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t2-line2",
+        "chinese": "不是，是昨天的。",
+        "pinyin": "Bú shì, shì zuótiān de.",
+        "translation": "No, it's yesterday's.",
+        "words": [
+          { "word": "昨天", "pinyin": "zuótiān", "meaning": "yesterday" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t2-line3",
+        "chinese": "你听，是不是送牛奶的来了？",
+        "pinyin": "Nǐ tīng, shì bú shì sòng niúnǎi de lái le?",
+        "translation": "Listen, has the milkman come?",
+        "words": [
+          { "word": "送", "pinyin": "sòng", "meaning": "to deliver, to give" },
+          { "word": "牛奶", "pinyin": "niúnǎi", "meaning": "milk" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t2-line4",
+        "chinese": "我看一下。不是，是送报纸的。",
+        "pinyin": "Wǒ kàn yíxià. Bú shì, shì sòng bàozhǐ de.",
+        "translation": "Let me check. No, it's the newsboy.",
+        "words": [
+          { "word": "一下", "pinyin": "yíxià", "meaning": "a bit, once (softens the verb)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t3-line1",
+        "chinese": "这是谁的房间？",
+        "pinyin": "Zhè shì shéi de fángjiān?",
+        "translation": "Whose room is this?",
+        "words": [
+          { "word": "房间", "pinyin": "fángjiān", "meaning": "room" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t3-line2",
+        "chinese": "这是我跟我丈夫的，旁边那个小的房间是我女儿的。",
+        "pinyin": "Zhè shì wǒ gēn wǒ zhàngfu de, pángbiān nàge xiǎo de fángjiān shì wǒ nǚ'ér de.",
+        "translation": "It is my husband's and mine. The small room next to it is my daughter's.",
+        "words": [
+          { "word": "丈夫", "pinyin": "zhàngfu", "meaning": "husband" },
+          { "word": "旁边", "pinyin": "pángbiān", "meaning": "side, beside" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t3-line3",
+        "chinese": "你女儿的房间真漂亮！都是粉色的。",
+        "pinyin": "Nǐ nǚ'ér de fángjiān zhēn piàoliang! Dōu shì fěnsè de.",
+        "translation": "Your daughter's room is so beautiful! Everything is pink.",
+        "words": [
+          { "word": "真", "pinyin": "zhēn", "meaning": "really, indeed" },
+          { "word": "粉色", "pinyin": "fěnsè", "meaning": "pink" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t3-line4",
+        "chinese": "是啊，粉色是我女儿最喜欢的颜色。",
+        "pinyin": "Shì a, fěnsè shì wǒ nǚ'ér zuì xǐhuan de yánsè.",
+        "translation": "Yes, pink is my daughter's favorite color.",
+        "words": [
+          { "word": "颜色", "pinyin": "yánsè", "meaning": "color" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t4-line1",
+        "chinese": "你看见我的杯子了吗？",
+        "pinyin": "Nǐ kànjiàn wǒ de bēizi le ma?",
+        "translation": "Have you seen my cup?",
+        "words": [
+          { "word": "杯子", "pinyin": "bēizi", "meaning": "cup, glass" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t4-line2",
+        "chinese": "这里有几个杯子，哪个是你的？",
+        "pinyin": "Zhèlǐ yǒu jǐ ge bēizi, nǎge shì nǐ de?",
+        "translation": "There are several cups here; which one is yours?",
+        "words": [
+          { "word": "几", "pinyin": "jǐ", "meaning": "a few, several" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t4-line3",
+        "chinese": "左边那个红色的是我的。",
+        "pinyin": "Zuǒbiān nàge hóngsè de shì wǒ de.",
+        "translation": "The red one on the left is mine.",
+        "words": [
+          { "word": "左边", "pinyin": "zuǒbiān", "meaning": "left side" },
+          { "word": "红色", "pinyin": "hóngsè", "meaning": "red" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l3-t4-line4",
+        "chinese": "给你。",
+        "pinyin": "Gěi nǐ.",
+        "translation": "Here you go.",
+        "words": [
+          { "word": "给", "pinyin": "gěi", "meaning": "to give, here you go" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l3-gp1",
+        "title": "Structural Particle 的 (de) — 的-phrase as noun",
+        "description": "的 placed after a noun, pronoun, or adjective forms a noun-like phrase. The modified noun can be omitted when the context is clear.",
+        "examples": [
+          {
+            "chinese": "左边那个红色的是我的。",
+            "pinyin": "Zuǒbiān nàge hóngsè de shì wǒ de.",
+            "translation": "The red one on the left is mine."
+          },
+          {
+            "chinese": "送报纸的来了。",
+            "pinyin": "Sòng bàozhǐ de lái le.",
+            "translation": "The newspaper delivery person has come."
+          }
+        ]
+      },
+      {
+        "id": "hsk2-l3-gp2",
+        "title": "一下 (yíxià) — softening a verb",
+        "description": "一下 placed after a verb indicates the action lasts a short time or makes the request sound more polite and casual.",
+        "examples": [
+          {
+            "chinese": "我看一下。",
+            "pinyin": "Wǒ kàn yíxià.",
+            "translation": "Let me take a look."
+          },
+          {
+            "chinese": "请等一下。",
+            "pinyin": "Qǐng děng yíxià.",
+            "translation": "Please wait a moment."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 4,
+    "title": "这个工作是他帮我介绍的 — This job was recommended by him",
+    "lines": [
+      {
+        "lineId": "hsk2-l4-t1-line1",
+        "chinese": "生日快乐！这是送给你的！",
+        "pinyin": "Shēngrì kuàilè! Zhè shì sòng gěi nǐ de!",
+        "translation": "Happy birthday! This is for you!",
+        "words": [
+          { "word": "生日", "pinyin": "shēngrì", "meaning": "birthday" },
+          { "word": "快乐", "pinyin": "kuàilè", "meaning": "happy" },
+          { "word": "给", "pinyin": "gěi", "meaning": "to, for" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t1-line2",
+        "chinese": "是什么？是一本书吗？",
+        "pinyin": "Shì shénme? Shì yì běn shū ma?",
+        "translation": "What is it? Is it a book?",
+        "words": [
+          { "word": "书", "pinyin": "shū", "meaning": "book" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t1-line3",
+        "chinese": "对，这本书是我写的。",
+        "pinyin": "Duì, zhè běn shū shì wǒ xiě de.",
+        "translation": "Yes, I wrote this book.",
+        "words": [
+          { "word": "写", "pinyin": "xiě", "meaning": "to write" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t1-line4",
+        "chinese": "太谢谢你了！",
+        "pinyin": "Tài xièxie nǐ le!",
+        "translation": "Thank you so much!",
+        "words": [
+          { "word": "太", "pinyin": "tài", "meaning": "too, so very" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t2-line1",
+        "chinese": "早上有你的电话。",
+        "pinyin": "Zǎoshang yǒu nǐ de diànhuà.",
+        "translation": "There was a phone call for you this morning.",
+        "words": [
+          { "word": "电话", "pinyin": "diànhuà", "meaning": "phone call, telephone" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t2-line2",
+        "chinese": "谁打的？",
+        "pinyin": "Shéi dǎ de?",
+        "translation": "Who called?",
+        "words": [
+          { "word": "打", "pinyin": "dǎ", "meaning": "to make (a call)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t2-line3",
+        "chinese": "不知道，是儿子接的。",
+        "pinyin": "Bù zhīdào, shì érzi jiē de.",
+        "translation": "I don't know, our son answered it.",
+        "words": [
+          { "word": "接", "pinyin": "jiē", "meaning": "to receive, to answer" },
+          { "word": "儿子", "pinyin": "érzi", "meaning": "son" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t2-line4",
+        "chinese": "好，我等一会儿问一下儿子。",
+        "pinyin": "Hǎo, wǒ děng yìhuǐr wèn yíxià érzi.",
+        "translation": "Okay, I'll ask my son in a moment.",
+        "words": [
+          { "word": "问", "pinyin": "wèn", "meaning": "to ask" },
+          { "word": "等", "pinyin": "děng", "meaning": "to wait" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t3-line1",
+        "chinese": "你喜欢踢足球吗？",
+        "pinyin": "Nǐ xǐhuan tī zúqiú ma?",
+        "translation": "Do you like playing soccer?",
+        "words": [
+          { "word": "踢足球", "pinyin": "tī zúqiú", "meaning": "to play soccer" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t3-line2",
+        "chinese": "非常喜欢。",
+        "pinyin": "Fēicháng xǐhuan.",
+        "translation": "I like it very much.",
+        "words": [
+          { "word": "非常", "pinyin": "fēicháng", "meaning": "very, extremely" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t3-line3",
+        "chinese": "你是什么时候开始踢足球的？",
+        "pinyin": "Nǐ shì shénme shíhou kāishǐ tī zúqiú de?",
+        "translation": "When did you start playing soccer?",
+        "words": [
+          { "word": "开始", "pinyin": "kāishǐ", "meaning": "to start" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t3-line4",
+        "chinese": "我十一岁的时候开始踢足球，已经踢了十年了。",
+        "pinyin": "Wǒ shíyī suì de shíhou kāishǐ tī zúqiú, yǐjīng tī le shí nián le.",
+        "translation": "I started playing soccer when I was eleven, and I've been playing for ten years.",
+        "words": [
+          { "word": "已经", "pinyin": "yǐjīng", "meaning": "already" },
+          { "word": "的时候", "pinyin": "de shíhou", "meaning": "when, at the time of" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t4-line1",
+        "chinese": "你在这儿工作多长时间了？",
+        "pinyin": "Nǐ zài zhèr gōngzuò duō cháng shíjiān le?",
+        "translation": "How long have you been working here?",
+        "words": [
+          { "word": "长", "pinyin": "cháng", "meaning": "long" },
+          { "word": "时间", "pinyin": "shíjiān", "meaning": "time" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t4-line2",
+        "chinese": "已经两年多了，我是2011年来的。",
+        "pinyin": "Yǐjīng liǎng nián duō le, wǒ shì èr-líng-yī-yī nián lái de.",
+        "translation": "More than two years already. I came here in 2011.",
+        "words": [
+          { "word": "已经", "pinyin": "yǐjīng", "meaning": "already" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t4-line3",
+        "chinese": "你认识谢先生吗？",
+        "pinyin": "Nǐ rènshi Xiè xiānsheng ma?",
+        "translation": "Do you know Mr. Xie?",
+        "words": [
+          { "word": "认识", "pinyin": "rènshi", "meaning": "to know (a person)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l4-t4-line4",
+        "chinese": "认识，我们是大学同学，这个工作是他帮我介绍的。",
+        "pinyin": "Rènshi, wǒmen shì dàxué tóngxué, zhège gōngzuò shì tā bāng wǒ jièshào de.",
+        "translation": "Yes, we were college classmates. He recommended me for this job.",
+        "words": [
+          { "word": "帮", "pinyin": "bāng", "meaning": "to help" },
+          { "word": "介绍", "pinyin": "jièshào", "meaning": "to introduce, to recommend" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l4-gp1",
+        "title": "是……的 Structure — Emphasizing past actions",
+        "description": "The 是…的 structure is used to emphasize the time, place, manner, or agent of an action that has already happened.",
+        "examples": [
+          {
+            "chinese": "这个工作是他帮我介绍的。",
+            "pinyin": "Zhège gōngzuò shì tā bāng wǒ jièshào de.",
+            "translation": "This job was recommended by him."
+          },
+          {
+            "chinese": "这本书是我写的。",
+            "pinyin": "Zhè běn shū shì wǒ xiě de.",
+            "translation": "This book was written by me."
+          },
+          {
+            "chinese": "谁打的？",
+            "pinyin": "Shéi dǎ de?",
+            "translation": "Who (was it that) called?"
+          }
+        ]
+      },
+      {
+        "id": "hsk2-l4-gp2",
+        "title": "……的时候 — At the time when",
+        "description": "的时候 is used after a noun, verb phrase, or clause to indicate a point in time or a time period.",
+        "examples": [
+          {
+            "chinese": "我十一岁的时候开始踢足球。",
+            "pinyin": "Wǒ shíyī suì de shíhou kāishǐ tī zúqiú.",
+            "translation": "I started playing soccer when I was eleven."
+          }
+        ]
+      },
+      {
+        "id": "hsk2-l4-gp3",
+        "title": "已经……了 — Already (completed / ongoing)",
+        "description": "已经…了 indicates that an action has already been completed or a state has already persisted.",
+        "examples": [
+          {
+            "chinese": "已经两年多了。",
+            "pinyin": "Yǐjīng liǎng nián duō le.",
+            "translation": "It has already been more than two years."
+          },
+          {
+            "chinese": "已经踢了十年了。",
+            "pinyin": "Yǐjīng tī le shí nián le.",
+            "translation": "I have already been playing for ten years."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 5,
+    "title": "就买这件吧 — Take this one",
+    "lines": [
+      {
+        "lineId": "hsk2-l5-t1-line1",
+        "chinese": "晚上我们去饭馆吃饭，怎么样？",
+        "pinyin": "Wǎnshang wǒmen qù fànguǎn chīfàn, zěnmeyàng?",
+        "translation": "How about eating at a restaurant tonight?",
+        "words": [
+          { "word": "晚上", "pinyin": "wǎnshang", "meaning": "evening" },
+          { "word": "饭馆", "pinyin": "fànguǎn", "meaning": "restaurant" },
+          { "word": "怎么样", "pinyin": "zěnmeyàng", "meaning": "how about it" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t1-line2",
+        "chinese": "我不想去外面吃，我想在家里吃。",
+        "pinyin": "Wǒ bù xiǎng qù wàimiàn chī, wǒ xiǎng zài jiālǐ chī.",
+        "translation": "I don't want to eat out; I want to eat at home.",
+        "words": [
+          { "word": "外面", "pinyin": "wàimiàn", "meaning": "outside" },
+          { "word": "家里", "pinyin": "jiālǐ", "meaning": "at home" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t1-line3",
+        "chinese": "那你准备做什么好吃的？",
+        "pinyin": "Nà nǐ zhǔnbèi zuò shénme hǎochī de?",
+        "translation": "Then what are you preparing to cook?",
+        "words": [
+          { "word": "准备", "pinyin": "zhǔnbèi", "meaning": "to prepare" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t1-line4",
+        "chinese": "就做你爱吃的鱼吧。",
+        "pinyin": "Jiù zuò nǐ ài chī de yú ba.",
+        "translation": "Let's just cook the fish you love.",
+        "words": [
+          { "word": "就", "pinyin": "jiù", "meaning": "exactly, then" },
+          { "word": "鱼", "pinyin": "yú", "meaning": "fish" },
+          { "word": "吧", "pinyin": "ba", "meaning": "suggestion particle" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t2-line1",
+        "chinese": "帮我看一下这件衣服怎么样？",
+        "pinyin": "Bāng wǒ kàn yíxià zhè jiàn yīfu zěnmeyàng?",
+        "translation": "Help me look at this piece of clothing; what do you think?",
+        "words": [
+          { "word": "件", "pinyin": "jiàn", "meaning": "measure word for clothes" },
+          { "word": "衣服", "pinyin": "yīfu", "meaning": "clothes" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t2-line2",
+        "chinese": "颜色还可以，就是有点儿大。",
+        "pinyin": "Yánsè hái kěyǐ, jiùshì yǒudiǎnr dà.",
+        "translation": "The color is okay, but it's a bit big.",
+        "words": [
+          { "word": "颜色", "pinyin": "yánsè", "meaning": "color" },
+          { "word": "还", "pinyin": "hái", "meaning": "still; fairly" },
+          { "word": "可以", "pinyin": "kěyǐ", "meaning": "okay; acceptable" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t2-line3",
+        "chinese": "这件小的怎么样？",
+        "pinyin": "Zhè jiàn xiǎo de zěnmeyàng?",
+        "translation": "How about this small one?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l5-t2-line4",
+        "chinese": "这件不错，就买这件吧。",
+        "pinyin": "Zhè jiàn búcuò, jiù mǎi zhè jiàn ba.",
+        "translation": "This one is good, let's just buy this one.",
+        "words": [
+          { "word": "不错", "pinyin": "búcuò", "meaning": "pretty good" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t3-line1",
+        "chinese": "今天去不去打球？",
+        "pinyin": "Jīntiān qù bú qù dǎqiú?",
+        "translation": "Are you going to play ball today?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l5-t3-line2",
+        "chinese": "这两天有点儿累，不去打球了。",
+        "pinyin": "Zhè liǎng tiān yǒudiǎnr lèi, bú qù dǎqiú le.",
+        "translation": "I've been a bit tired these two days, so I won't go.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l5-t3-line3",
+        "chinese": "你在做什么呢？是在想昨天的考试吗？",
+        "pinyin": "Nǐ zài zuò shénme ne? Shì zài xiǎng zuótiān de kǎoshì ma?",
+        "translation": "What are you doing? Are you thinking about yesterday's exam?",
+        "words": [
+          { "word": "考试", "pinyin": "kǎoshì", "meaning": "exam" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t3-line4",
+        "chinese": "是啊，我觉得听和说还可以，读和写不好。",
+        "pinyin": "Shì a, wǒ juéde tīng hé shuō hái kěyǐ, dú hé xiě bù hǎo.",
+        "translation": "Yes, I think listening and speaking were okay, but reading and writing were not good.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l5-t4-line1",
+        "chinese": "休息一下吧，喝咖啡吗？",
+        "pinyin": "Xiūxi yíxià ba, hē kāfēi ma?",
+        "translation": "Let's rest a bit; do you want coffee?",
+        "words": [
+          { "word": "咖啡", "pinyin": "kāfēi", "meaning": "coffee" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t4-line2",
+        "chinese": "不喝了，我已经喝了两杯了。",
+        "pinyin": "Bù hē le, wǒ yǐjīng hē le liǎng bēi le.",
+        "translation": "No, I've already had two cups.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l5-t4-line3",
+        "chinese": "是啊，咖啡喝多了对身体不好。",
+        "pinyin": "Shì a, kāfēi hē duō le duì shēntǐ bù hǎo.",
+        "translation": "Yes, drinking too much coffee is not good for your health.",
+        "words": [
+          { "word": "对", "pinyin": "duì", "meaning": "to, for" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l5-t4-line4",
+        "chinese": "以后我少喝一点儿，每天喝一杯。",
+        "pinyin": "Yǐhòu wǒ shǎo hē yìdiǎnr, měitiān hē yì bēi.",
+        "translation": "I'll drink less from now on, one cup a day.",
+        "words": [
+          { "word": "以后", "pinyin": "yǐhòu", "meaning": "after, in the future" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l5-gp1",
+        "title": "副词 \u0022就\u0022 — Indicating a natural conclusion",
+        "description": "就 is used to indicate a conclusion drawn under certain conditions, or to emphasize decisiveness.",
+        "examples": [
+          { "chinese": "就买这件吧。", "pinyin": "Jiù mǎi zhè jiàn ba.", "translation": "Let's just buy this one." },
+          { "chinese": "就做你爱吃的鱼吧。", "pinyin": "Jiù zuò nǐ ài chī de yú ba.", "translation": "Let's just cook the fish you love." }
+        ]
+      },
+      {
+        "id": "hsk2-l5-gp2",
+        "title": "副词 \u0022还\u0022 — Passably / fairly",
+        "description": "还 before an adjective or 可以 expresses that something is passable or fairly acceptable.",
+        "examples": [
+          { "chinese": "颜色还可以，就是有点儿大。", "pinyin": "Yánsè hái kěyǐ, jiùshì yǒudiǎnr dà.", "translation": "The color is okay, but it's a bit big." }
+        ]
+      },
+      {
+        "id": "hsk2-l5-gp3",
+        "title": "介词 \u0022对\u0022 — Indicating relationship",
+        "description": "对 indicates the relationship between an action/state and a person or thing.",
+        "examples": [
+          { "chinese": "咖啡喝多了对身体不好。", "pinyin": "Kāfēi hē duō le duì shēntǐ bù hǎo.", "translation": "Drinking too much coffee is not good for your health." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 6,
+    "title": "你怎么不吃了 — Why don't you eat more?",
+    "lines": [
+      {
+        "lineId": "hsk2-l6-t1-line1",
+        "chinese": "你知道小王今天什么时候来吗？",
+        "pinyin": "Nǐ zhīdào Xiǎo Wáng jīntiān shénme shíhou lái ma?",
+        "translation": "Do you know when Xiao Wang will come today?",
+        "words": [
+          { "word": "知道", "pinyin": "zhīdào", "meaning": "to know" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l6-t1-line2",
+        "chinese": "他已经来了。",
+        "pinyin": "Tā yǐjīng lái le.",
+        "translation": "He is already here.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l6-t1-line3",
+        "chinese": "你怎么知道他来了？",
+        "pinyin": "Nǐ zěnme zhīdào tā lái le?",
+        "translation": "How do you know he is here?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l6-t1-line4",
+        "chinese": "我在门外看见他的自行车了。",
+        "pinyin": "Wǒ zài mén wài kànjiàn tā de zìxíngchē le.",
+        "translation": "I saw his bicycle outside the door.",
+        "words": [
+          { "word": "门", "pinyin": "mén", "meaning": "door" },
+          { "word": "自行车", "pinyin": "zìxíngchē", "meaning": "bicycle" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l6-t2-line1",
+        "chinese": "今天的羊肉很好吃，你怎么不吃了？",
+        "pinyin": "Jīntiān de yángròu hěn hǎochī, nǐ zěnme bù chī le?",
+        "translation": "Today's mutton is delicious. Why don't you eat more?",
+        "words": [
+          { "word": "羊肉", "pinyin": "yángròu", "meaning": "mutton" },
+          { "word": "好吃", "pinyin": "hǎochī", "meaning": "delicious" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l6-t2-line2",
+        "chinese": "这个星期天天都吃羊肉，不想吃了。",
+        "pinyin": "Zhège xīngqī tiāntiān dōu chī yángròu, bù xiǎng chī le.",
+        "translation": "I've eaten mutton every day this week. I don't want to eat it anymore.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l6-t2-line3",
+        "chinese": "那你再吃一点儿面条吧。",
+        "pinyin": "Nà nǐ zài chī yìdiǎnr miàntiáo ba.",
+        "translation": "Then have some more noodles.",
+        "words": [
+          { "word": "面条", "pinyin": "miàntiáo", "meaning": "noodles" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l6-t2-line4",
+        "chinese": "好吧。",
+        "pinyin": "Hǎo ba.",
+        "translation": "Okay.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l6-t3-line1",
+        "chinese": "昨天你们怎么都没去打篮球？",
+        "pinyin": "Zuótiān nǐmen zěnme dōu méi qù dǎ lánqiú?",
+        "translation": "Why didn't any of you go to play basketball yesterday?",
+        "words": [
+          { "word": "篮球", "pinyin": "lánqiú", "meaning": "basketball" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l6-t3-line2",
+        "chinese": "因为昨天下雨，所以我们都没去。我留在家里看电视了。",
+        "pinyin": "Yīnwèi zuótiān xiàyǔ, suǒyǐ wǒmen dōu méi qù. Wǒ liú zài jiālǐ kàn diànshì le.",
+        "translation": "Because it rained yesterday, we didn't go. I stayed home and watched TV.",
+        "words": [
+          { "word": "因为", "pinyin": "yīnwèi", "meaning": "because" },
+          { "word": "所以", "pinyin": "suǒyǐ", "meaning": "so, therefore" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l6-t4-line1",
+        "chinese": "经理，我明天想请假。",
+        "pinyin": "Jīnglǐ, wǒ míngtiān xiǎng qǐngjià.",
+        "translation": "Manager, I want to ask for leave tomorrow.",
+        "words": [
+          { "word": "经理", "pinyin": "jīnglǐ", "meaning": "manager" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l6-t4-line2",
+        "chinese": "你怎么了？生病了吗？",
+        "pinyin": "Nǐ zěnme le? Shēngbìng le ma?",
+        "translation": "What's wrong? Are you sick?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l6-t4-line3",
+        "chinese": "不是，我一个朋友要来北京，我要去机场接他。",
+        "pinyin": "Bú shì, wǒ yí ge péngyou yào lái Běijīng, wǒ yào qù jīchǎng jiē tā.",
+        "translation": "No, a friend of mine is coming to Beijing, and I'm going to the airport to pick him up.",
+        "words": [
+          { "word": "机场", "pinyin": "jīchǎng", "meaning": "airport" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l6-gp1",
+        "title": "疑问代词 \u0022怎么\u0022 — Asking for reasons",
+        "description": "怎么 is used to ask about the reason for something, often with a tone of surprise or dissatisfaction.",
+        "examples": [
+          { "chinese": "你怎么不吃了？", "pinyin": "Nǐ zěnme bù chī le?", "translation": "Why don't you eat more?" },
+          { "chinese": "昨天你们怎么都没去打篮球？", "pinyin": "Zuótiān nǐmen zěnme dōu méi qù dǎ lánqiú?", "translation": "Why didn't any of you go to play basketball yesterday?" }
+        ]
+      },
+      {
+        "id": "hsk2-l6-gp2",
+        "title": "\u201c因为……所以……\u201d — Cause and effect",
+        "description": "因为……所以…… expresses a cause-and-effect relationship.",
+        "examples": [
+          { "chinese": "因为昨天下雨，所以我们都没去。", "pinyin": "Yīnwèi zuótiān xiàyǔ, suǒyǐ wǒmen dōu méi qù.", "translation": "Because it rained yesterday, we didn't go." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 7,
+    "title": "你家离公司远吗 — Do you live far from your company?",
+    "lines": [
+      {
+        "lineId": "hsk2-l7-t1-line1",
+        "chinese": "大卫回来了吗？",
+        "pinyin": "Dàwèi huílái le ma?",
+        "translation": "Is David back?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l7-t1-line2",
+        "chinese": "没有，他还在教室学习呢。",
+        "pinyin": "Méiyǒu, tā hái zài jiàoshì xuéxí ne.",
+        "translation": "No, he is still studying in the classroom.",
+        "words": [
+          { "word": "教室", "pinyin": "jiàoshì", "meaning": "classroom" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l7-t1-line3",
+        "chinese": "已经九点多了，他怎么还在学习？",
+        "pinyin": "Yǐjīng jiǔ diǎn duō le, tā zěnme hái zài xuéxí?",
+        "translation": "It's past nine o'clock. Why is he still studying?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l7-t1-line4",
+        "chinese": "明天有考试，他说今天要好好准备。",
+        "pinyin": "Míngtiān yǒu kǎoshì, tā shuō jīntiān yào hǎohǎo zhǔnbèi.",
+        "translation": "There is an exam tomorrow. He said he needs to prepare well today.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l7-t2-line1",
+        "chinese": "你家离公司远吗？",
+        "pinyin": "Nǐ jiā lí gōngsī yuǎn ma?",
+        "translation": "Is your home far from the company?",
+        "words": [
+          { "word": "离", "pinyin": "lí", "meaning": "away from" },
+          { "word": "远", "pinyin": "yuǎn", "meaning": "far" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l7-t2-line2",
+        "chinese": "很远，坐公共汽车要一个多小时呢。",
+        "pinyin": "Hěn yuǎn, zuò gōnggòng qìchē yào yí ge duō xiǎoshí ne.",
+        "translation": "Very far. It takes more than an hour by bus.",
+        "words": [
+          { "word": "公共汽车", "pinyin": "gōnggòng qìchē", "meaning": "bus" },
+          { "word": "小时", "pinyin": "xiǎoshí", "meaning": "hour" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l7-t2-line3",
+        "chinese": "坐公共汽车太慢了，你怎么不开车？",
+        "pinyin": "Zuò gōnggòng qìchē tài màn le, nǐ zěnme bù kāichē?",
+        "translation": "Taking the bus is too slow. Why don't you drive?",
+        "words": [
+          { "word": "慢", "pinyin": "màn", "meaning": "slow" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l7-t2-line4",
+        "chinese": "开车也不快，路上车太多了！",
+        "pinyin": "Kāichē yě bú kuài, lùshang chē tài duō le!",
+        "translation": "Driving isn't fast either; there is too much traffic on the road!",
+        "words": [
+          { "word": "快", "pinyin": "kuài", "meaning": "fast" },
+          { "word": "路", "pinyin": "lù", "meaning": "road" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l7-t3-line1",
+        "chinese": "今天晚上我们一起吃饭吧，给你过生日。",
+        "pinyin": "Jīntiān wǎnshang wǒmen yìqǐ chīfàn ba, gěi nǐ guò shēngrì.",
+        "translation": "Let's have dinner together tonight to celebrate your birthday.",
+        "words": [
+          { "word": "过", "pinyin": "guò", "meaning": "to spend; to celebrate" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l7-t3-line2",
+        "chinese": "今天离我的生日还有一个多星期呢。",
+        "pinyin": "Jīntiān lí wǒ de shēngrì hái yǒu yí ge duō xīngqī ne.",
+        "translation": "My birthday is still more than a week away.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l7-t3-line3",
+        "chinese": "下个星期我要去北京出差，今天吃吧。",
+        "pinyin": "Xià ge xīngqī wǒ yào qù Běijīng chūchāi, jīntiān chī ba.",
+        "translation": "I'm going to Beijing on a business trip next week, so let's eat today.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l7-t3-line4",
+        "chinese": "好吧，离这儿不远有一个中国饭馆，走几分钟就到了。",
+        "pinyin": "Hǎo ba, lí zhèr bù yuǎn yǒu yí ge Zhōngguó fànguǎn, zǒu jǐ fēnzhōng jiù dào le.",
+        "translation": "Okay. There is a Chinese restaurant not far from here. It's only a few minutes' walk.",
+        "words": [
+          { "word": "走", "pinyin": "zǒu", "meaning": "to walk" },
+          { "word": "到", "pinyin": "dào", "meaning": "to arrive" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l7-t4-line1",
+        "chinese": "中午休息时间长吗？",
+        "pinyin": "Zhōngwǔ xiūxi shíjiān cháng ma?",
+        "translation": "Is the lunch break long?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l7-t4-line2",
+        "chinese": "不长，只有一个小时。",
+        "pinyin": "Bù cháng, zhǐyǒu yí ge xiǎoshí.",
+        "translation": "No, it's only one hour.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l7-t4-line3",
+        "chinese": "你在那儿工作多长时间了？",
+        "pinyin": "Nǐ zài nàr gōngzuò duō cháng shíjiān le?",
+        "translation": "How long have you been working there?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l7-t4-line4",
+        "chinese": "三年多了。",
+        "pinyin": "Sān nián duō le.",
+        "translation": "More than three years.",
+        "words": []
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l7-gp1",
+        "title": "介词 \u0022离\u0022 — Distance between two places/times",
+        "description": "离 is used to indicate the distance between two places or two points in time.",
+        "examples": [
+          { "chinese": "你家离公司远吗？", "pinyin": "Nǐ jiā lí gōngsī yuǎn ma?", "translation": "Is your home far from the company?" },
+          { "chinese": "今天离我的生日还有一个多星期呢。", "pinyin": "Jīntiān lí wǒ de shēngrì hái yǒu yí ge duō xīngqī ne.", "translation": "My birthday is still more than a week away." }
+        ]
+      },
+      {
+        "id": "hsk2-l7-gp2",
+        "title": "语气助词 \u0022呢\u0022 — Confirming a fact",
+        "description": "呢 at the end of a sentence confirms a fact or draws the listener's attention to something evident.",
+        "examples": [
+          { "chinese": "他还在教室学习呢。", "pinyin": "Tā hái zài jiàoshì xuéxí ne.", "translation": "He is still studying in the classroom." },
+          { "chinese": "很远，坐公共汽车要一个多小时呢。", "pinyin": "Hěn yuǎn, zuò gōnggòng qìchē yào yí ge duō xiǎoshí ne.", "translation": "Very far. It takes more than an hour by bus." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 8,
+    "title": "让我想想再告诉你 — Let me think about it and then I'll tell you",
+    "lines": [
+      {
+        "lineId": "hsk2-l8-t1-line1",
+        "chinese": "我们下午去看电影，好吗？",
+        "pinyin": "Wǒmen xiàwǔ qù kàn diànyǐng, hǎo ma?",
+        "translation": "Let's go to the movies this afternoon, okay?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t1-line2",
+        "chinese": "让我想想再告诉你。",
+        "pinyin": "Ràng wǒ xiǎngxiǎng zài gàosu nǐ.",
+        "translation": "Let me think about it and then I'll tell you.",
+        "words": [
+          { "word": "让", "pinyin": "ràng", "meaning": "to let, to allow" },
+          { "word": "再", "pinyin": "zài", "meaning": "again, then" },
+          { "word": "告诉", "pinyin": "gàosu", "meaning": "to tell" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l8-t1-line3",
+        "chinese": "外面天气很好，我们去外面踢足球吧。",
+        "pinyin": "Wàimiàn tiānqì hěn hǎo, wǒmen qù wàimiàn tī zúqiú ba.",
+        "translation": "The weather is great outside. Let's go play soccer.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t1-line4",
+        "chinese": "好，等我一下。",
+        "pinyin": "Hǎo, děng wǒ yíxià.",
+        "translation": "Okay, wait for me.",
+        "words": [
+          { "word": "等", "pinyin": "děng", "meaning": "to wait" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l8-t2-line1",
+        "chinese": "服务员，我们要点菜。",
+        "pinyin": "Fúwùyuán, wǒmen yào diǎncài.",
+        "translation": "Waiter, we want to order.",
+        "words": [
+          { "word": "服务员", "pinyin": "fúwùyuán", "meaning": "waiter/waitress" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l8-t2-line2",
+        "chinese": "好的。这是菜单。",
+        "pinyin": "Hǎo de. Zhè shì càidān.",
+        "translation": "Okay. This is the menu.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t2-line3",
+        "chinese": "请帮我们介绍一下这儿的特色菜。",
+        "pinyin": "Qǐng bāng wǒmen jièshào yíxià zhèr de tèsècài.",
+        "translation": "Please recommend some specialty dishes of yours.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t2-line4",
+        "chinese": "好的。",
+        "pinyin": "Hǎo de.",
+        "translation": "Okay.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t3-line1",
+        "chinese": "你看，这件衣服怎么样？",
+        "pinyin": "Nǐ kàn, zhè jiàn yīfu zěnmeyàng?",
+        "translation": "Look, what do you think of this piece of clothing?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t3-line2",
+        "chinese": "颜色很漂亮，但是有点儿贵。",
+        "pinyin": "Yánsè hěn piàoliang, dànshì yǒudiǎnr guì.",
+        "translation": "The color is beautiful, but it's a bit expensive.",
+        "words": [
+          { "word": "贵", "pinyin": "guì", "meaning": "expensive" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l8-t3-line3",
+        "chinese": "那件黑色的呢？",
+        "pinyin": "Nà jiàn hēisè de ne?",
+        "translation": "How about that black one?",
+        "words": [
+          { "word": "黑", "pinyin": "hēisè", "meaning": "black" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l8-t3-line4",
+        "chinese": "那件不贵，也很漂亮。",
+        "pinyin": "Nà jiàn bú guì, yě hěn piàoliang.",
+        "translation": "That one is not expensive and also very beautiful.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t4-line1",
+        "chinese": "你在那儿找什么呢？",
+        "pinyin": "Nǐ zài nàr zhǎo shénme ne?",
+        "translation": "What are you looking for over there?",
+        "words": [
+          { "word": "找", "pinyin": "zhǎo", "meaning": "to look for" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l8-t4-line2",
+        "chinese": "你看见我的手表了吗？",
+        "pinyin": "Nǐ kànjiàn wǒ de shǒubiǎo le ma?",
+        "translation": "Have you seen my watch?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t4-line3",
+        "chinese": "我没看见。你看看桌子上面有没有。",
+        "pinyin": "Wǒ méi kànjiàn. Nǐ kànkan zhuōzi shàngmiàn yǒu méiyǒu.",
+        "translation": "I haven't. See if it's on the table.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l8-t4-line4",
+        "chinese": "也没有。",
+        "pinyin": "Yě méiyǒu.",
+        "translation": "No, it's not.",
+        "words": []
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l8-gp1",
+        "title": "副词 \u0022再\u0022 — Sequential actions",
+        "description": "再 indicates that one action occurs after another is completed first.",
+        "examples": [
+          { "chinese": "让我想想再告诉你。", "pinyin": "Ràng wǒ xiǎngxiǎng zài gàosu nǐ.", "translation": "Let me think about it and then I'll tell you." }
+        ]
+      },
+      {
+        "id": "hsk2-l8-gp2",
+        "title": "兼语句 \u0022让/使\u0022 — Causative sentences",
+        "description": "让 + person + verb means 'let/allow someone to do something'. It is a causative structure.",
+        "examples": [
+          { "chinese": "让我想想再告诉你。", "pinyin": "Ràng wǒ xiǎngxiǎng zài gàosu nǐ.", "translation": "Let me think about it and then I'll tell you." },
+          { "chinese": "好，等我一下。", "pinyin": "Hǎo, děng wǒ yíxià.", "translation": "Okay, wait for me." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 9,
+    "title": "题太多，我没做完 — There were too many questions; I didn't finish them all",
+    "lines": [
+      {
+        "lineId": "hsk2-l9-t1-line1",
+        "chinese": "今天的考试你做完了吗？",
+        "pinyin": "Jīntiān de kǎoshì nǐ zuò wán le ma?",
+        "translation": "Did you finish today's exam?",
+        "words": [
+          { "word": "完", "pinyin": "wán", "meaning": "to finish" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l9-t1-line2",
+        "chinese": "做完了。",
+        "pinyin": "Zuò wán le.",
+        "translation": "Yes, I did.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t1-line3",
+        "chinese": "题多吗？",
+        "pinyin": "Tí duō ma?",
+        "translation": "Were there many questions?",
+        "words": [
+          { "word": "题", "pinyin": "tí", "meaning": "question, topic" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l9-t1-line4",
+        "chinese": "题太多，我没做完。",
+        "pinyin": "Tí tài duō, wǒ méi zuò wán.",
+        "translation": "There were too many. I didn't finish.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t2-line1",
+        "chinese": "你看见我的笔了吗？",
+        "pinyin": "Nǐ kànjiàn wǒ de bǐ le ma?",
+        "translation": "Have you seen my pen?",
+        "words": [
+          { "word": "笔", "pinyin": "bǐ", "meaning": "pen" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l9-t2-line2",
+        "chinese": "我没看见。你找找书包里。",
+        "pinyin": "Wǒ méi kànjiàn. Nǐ zhǎozhao shūbāo lǐ.",
+        "translation": "I haven't. Check your schoolbag.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t2-line3",
+        "chinese": "书包里也没有。",
+        "pinyin": "Shūbāo lǐ yě méiyǒu.",
+        "translation": "It's not in the bag either.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t2-line4",
+        "chinese": "你看看桌子下面。",
+        "pinyin": "Nǐ kànkan zhuōzi xiàmiàn.",
+        "translation": "Look under the table.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t3-line1",
+        "chinese": "你听懂老师说的话了吗？",
+        "pinyin": "Nǐ tīng dǒng lǎoshī shuō de huà le ma?",
+        "translation": "Did you understand what the teacher said?",
+        "words": [
+          { "word": "懂", "pinyin": "dǒng", "meaning": "to understand" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l9-t3-line2",
+        "chinese": "听懂了。",
+        "pinyin": "Tīng dǒng le.",
+        "translation": "Yes, I did.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t3-line3",
+        "chinese": "那你帮我看看这道题。",
+        "pinyin": "Nà nǐ bāng wǒ kànkan zhè dào tí.",
+        "translation": "Then help me look at this question.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t3-line4",
+        "chinese": "好的。",
+        "pinyin": "Hǎo de.",
+        "translation": "Okay.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t4-line1",
+        "chinese": "你怎么还没去睡觉？",
+        "pinyin": "Nǐ zěnme hái méi qù shuìjiào?",
+        "translation": "Why haven't you gone to sleep yet?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l9-t4-line2",
+        "chinese": "我在看一本有意思的书。",
+        "pinyin": "Wǒ zài kàn yì běn yǒuyìsi de shū.",
+        "translation": "I'm reading an interesting book.",
+        "words": [
+          { "word": "意思", "pinyin": "yìsi", "meaning": "meaning; interesting" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l9-t4-line3",
+        "chinese": "明天还要上班，快去睡吧。",
+        "pinyin": "Míngtiān hái yào shàngbān, kuài qù shuì ba.",
+        "translation": "You have to go to work tomorrow. Go to sleep quickly.",
+        "words": [
+          { "word": "上班", "pinyin": "shàngbān", "meaning": "to go to work" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l9-t4-line4",
+        "chinese": "再看几页就去。",
+        "pinyin": "Zài kàn jǐ yè jiù qù.",
+        "translation": "I'll go after reading a few more pages.",
+        "words": []
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l9-gp1",
+        "title": "结果补语 — Resultative complement",
+        "description": "A verb followed by an adjective or another verb to show the result of the action.",
+        "examples": [
+          { "chinese": "题太多，我没做完。", "pinyin": "Tí tài duō, wǒ méi zuò wán.", "translation": "There were too many. I didn't finish." },
+          { "chinese": "你听懂老师说的话了吗？", "pinyin": "Nǐ tīng dǒng lǎoshī shuō de huà le ma?", "translation": "Did you understand what the teacher said?" }
+        ]
+      },
+      {
+        "id": "hsk2-l9-gp2",
+        "title": "介词 \u0022从\u0022 — Starting point of time or space",
+        "description": "从 indicates the starting point of an action in time or space.",
+        "examples": [
+          { "chinese": "从明天开始我要多运动。", "pinyin": "Cóng míngtiān kāishǐ wǒ yào duō yùndòng.", "translation": "Starting from tomorrow I'll exercise more." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 10,
+    "title": "别找了，手机在桌子上呢 — Stop looking; the phone is on the desk",
+    "lines": [
+      {
+        "lineId": "hsk2-l10-t1-line1",
+        "chinese": "别找了，手机在桌子上呢。",
+        "pinyin": "Bié zhǎo le, shǒujī zài zhuōzi shàng ne.",
+        "translation": "Stop looking; the phone is on the desk.",
+        "words": [
+          { "word": "别", "pinyin": "bié", "meaning": "don't" },
+          { "word": "手机", "pinyin": "shǒujī", "meaning": "mobile phone" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l10-t1-line2",
+        "chinese": "我刚才怎么没看见？",
+        "pinyin": "Wǒ gāngcái zěnme méi kànjiàn?",
+        "translation": "Why didn't I see it just now?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t1-line3",
+        "chinese": "你刚才找了吗？",
+        "pinyin": "Nǐ gāngcái zhǎo le ma?",
+        "translation": "Did you look just now?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t1-line4",
+        "chinese": "找了，没找到。",
+        "pinyin": "Zhǎo le, méi zhǎodào.",
+        "translation": "I did, but I couldn't find it.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t2-line1",
+        "chinese": "别看报纸了，医生说你要多休息。",
+        "pinyin": "Bié kàn bàozhǐ le, yīshēng shuō nǐ yào duō xiūxi.",
+        "translation": "Stop reading the newspaper. The doctor said you need more rest.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t2-line2",
+        "chinese": "好吧。我不看了。",
+        "pinyin": "Hǎo ba. Wǒ bú kàn le.",
+        "translation": "Okay. I'll stop.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t2-line3",
+        "chinese": "喝杯牛奶吧。",
+        "pinyin": "Hē bēi niúnǎi ba.",
+        "translation": "Have a cup of milk.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t2-line4",
+        "chinese": "谢谢。",
+        "pinyin": "Xièxie.",
+        "translation": "Thank you.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t3-line1",
+        "chinese": "你看见我的笔了吗？",
+        "pinyin": "Nǐ kànjiàn wǒ de bǐ le ma?",
+        "translation": "Have you seen my pen?",
+        "words": [
+          { "word": "笔", "pinyin": "bǐ", "meaning": "pen" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l10-t3-line2",
+        "chinese": "那不是吗？在桌子下面。",
+        "pinyin": "Nà bú shì ma? Zài zhuōzi xiàmiàn.",
+        "translation": "Isn't that it? Under the table.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t3-line3",
+        "chinese": "哪儿？我看不到。",
+        "pinyin": "Nǎr? Wǒ kàn bù dào.",
+        "translation": "Where? I can't see it.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t3-line4",
+        "chinese": "我帮你拿吧。",
+        "pinyin": "Wǒ bāng nǐ ná ba.",
+        "translation": "Let me get it for you.",
+        "words": [
+          { "word": "拿", "pinyin": "ná", "meaning": "to take, to hold" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l10-t4-line1",
+        "chinese": "今天的报纸在哪儿？",
+        "pinyin": "Jīntiān de bàozhǐ zài nǎr?",
+        "translation": "Where is today's newspaper?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t4-line2",
+        "chinese": "在桌子上，手机旁边。",
+        "pinyin": "Zài zhuōzi shàng, shǒujī pángbiān.",
+        "translation": "On the table, next to the phone.",
+        "words": [
+          { "word": "旁边", "pinyin": "pángbiān", "meaning": "beside, next to" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l10-t4-line3",
+        "chinese": "帮我拿一下报纸。",
+        "pinyin": "Bāng wǒ ná yíxià bàozhǐ.",
+        "translation": "Help me get the newspaper.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l10-t4-line4",
+        "chinese": "好的。",
+        "pinyin": "Hǎo de.",
+        "translation": "Okay.",
+        "words": []
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l10-gp1",
+        "title": "祈使句 \u0022别……了\u0022 — Don't... anymore",
+        "description": "别 + verb (+ 了) is an imperative structure used to tell someone to stop doing something.",
+        "examples": [
+          { "chinese": "别找了，手机在桌子上呢。", "pinyin": "Bié zhǎo le, shǒujī zài zhuōzi shàng ne.", "translation": "Stop looking; the phone is on the desk." },
+          { "chinese": "别看报纸了，医生说你要多休息。", "pinyin": "Bié kàn bàozhǐ le, yīshēng shuō nǐ yào duō xiūxi.", "translation": "Stop reading the newspaper. The doctor said you need more rest." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 11,
+    "title": "他比我大三岁 — He is three years older than me",
+    "lines": [
+      {
+        "lineId": "hsk2-l11-t1-line1",
+        "chinese": "王老师家离学校远吗？",
+        "pinyin": "Wáng lǎoshī jiā lí xuéxiào yuǎn ma?",
+        "translation": "Is Teacher Wang's home far from school?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t1-line2",
+        "chinese": "不远，他家比我家近一些。",
+        "pinyin": "Bù yuǎn, tā jiā bǐ wǒ jiā jìn yìxiē.",
+        "translation": "Not far; his home is a bit closer than mine.",
+        "words": [
+          { "word": "比", "pinyin": "bǐ", "meaning": "than (comparison)" },
+          { "word": "近", "pinyin": "jìn", "meaning": "near" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l11-t1-line3",
+        "chinese": "你和他谁大？",
+        "pinyin": "Nǐ hé tā shéi dà?",
+        "translation": "Who is older, you or him?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t1-line4",
+        "chinese": "他比我大三岁，他今年二十八岁。",
+        "pinyin": "Tā bǐ wǒ dà sān suì, tā jīnnián èrshíbā suì.",
+        "translation": "He is three years older than me; he is 28 this year.",
+        "words": [
+          { "word": "岁", "pinyin": "suì", "meaning": "year (of age)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l11-t2-line1",
+        "chinese": "昨天的歌唱得怎么样？",
+        "pinyin": "Zuótiān de gē chàng de zěnmeyàng?",
+        "translation": "How was the singing yesterday?",
+        "words": [
+          { "word": "唱歌", "pinyin": "chànggē", "meaning": "to sing" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l11-t2-line2",
+        "chinese": "虽然我唱得不怎么样，但是我很开心。",
+        "pinyin": "Suīrán wǒ chàng de bù zěnmeyàng, dànshì wǒ hěn kāixīn.",
+        "translation": "Although my singing wasn't that good, I was very happy.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t2-line3",
+        "chinese": "听说你的男朋友唱歌唱得很好。",
+        "pinyin": "Tīngshuō nǐ de nán péngyou chànggē chàng de hěn hǎo.",
+        "translation": "I heard your boyfriend sings very well.",
+        "words": [
+          { "word": "男", "pinyin": "nán", "meaning": "male" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l11-t2-line4",
+        "chinese": "是啊，他比我唱得好多了。",
+        "pinyin": "Shì a, tā bǐ wǒ chàng de hǎo duō le.",
+        "translation": "Yes, he sings much better than I do.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t3-line1",
+        "chinese": "这个班的学生多吗？",
+        "pinyin": "Zhège bān de xuésheng duō ma?",
+        "translation": "Are there many students in this class?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t3-line2",
+        "chinese": "不多，比那个班少五个学生。",
+        "pinyin": "Bù duō, bǐ nàge bān shǎo wǔ ge xuésheng.",
+        "translation": "Not many; five fewer than that class.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t3-line3",
+        "chinese": "你们班有多少个男学生？",
+        "pinyin": "Nǐmen bān yǒu duōshao ge nán xuésheng?",
+        "translation": "How many male students are in your class?",
+        "words": [
+          { "word": "女", "pinyin": "nǚ", "meaning": "female" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l11-t3-line4",
+        "chinese": "有十个，女学生比男学生多。",
+        "pinyin": "Yǒu shí ge, nǚ xuésheng bǐ nán xuésheng duō.",
+        "translation": "There are ten; there are more female students than male students.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t4-line1",
+        "chinese": "那个正在跑步的人是谁？",
+        "pinyin": "Nàge zhèngzài pǎobù de rén shì shéi?",
+        "translation": "Who is that person running over there?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t4-line2",
+        "chinese": "我不认识。",
+        "pinyin": "Wǒ bú rènshi.",
+        "translation": "I don't know him.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t4-line3",
+        "chinese": "他比大卫跑得快得多。",
+        "pinyin": "Tā bǐ Dàwèi pǎo de kuài de duō.",
+        "translation": "He runs much faster than David.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l11-t4-line4",
+        "chinese": "可能他是我们的新同学。",
+        "pinyin": "Kěnéng tā shì wǒmen de xīn tóngxué.",
+        "translation": "Maybe he is our new classmate.",
+        "words": []
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l11-gp1",
+        "title": "\"比\" 字句 — The comparison sentence",
+        "description": "Structure: A + 比 + B + adjective (+ quantitative complement). Used to compare two things.",
+        "examples": [
+          { "chinese": "他比我大三岁。", "pinyin": "Tā bǐ wǒ dà sān suì.", "translation": "He is three years older than me." },
+          { "chinese": "女学生比男学生多。", "pinyin": "Nǚ xuésheng bǐ nán xuésheng duō.", "translation": "There are more female students than male students." }
+        ]
+      },
+      {
+        "id": "hsk2-l11-gp2",
+        "title": "数量补语 — Quantitative complement",
+        "description": "A specific quantity added after the adjective in a 比-sentence to indicate the exact degree of difference.",
+        "examples": [
+          { "chinese": "他比我大三岁。", "pinyin": "Tā bǐ wǒ dà sān suì.", "translation": "He is three years older than me." },
+          { "chinese": "比那个班少五个学生。", "pinyin": "Bǐ nàge bān shǎo wǔ ge xuésheng.", "translation": "Five fewer students than that class." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 12,
+    "title": "你穿得太少了 — You are wearing too little",
+    "lines": [
+      {
+        "lineId": "hsk2-l12-t1-line1",
+        "chinese": "你怎么穿得这么少？外面冷吗？",
+        "pinyin": "Nǐ zěnme chuān de zhème shǎo? Wàimiàn lěng ma?",
+        "translation": "Why are you wearing so little? Is it cold outside?",
+        "words": [
+          { "word": "穿", "pinyin": "chuān", "meaning": "to wear" },
+          { "word": "得", "pinyin": "de", "meaning": "particle after verb describing manner" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l12-t1-line2",
+        "chinese": "外面不冷，我刚才去跑步了。",
+        "pinyin": "Wàimiàn bù lěng, wǒ gāngcái qù pǎobù le.",
+        "translation": "It's not cold; I just went for a run.",
+        "words": [
+          { "word": "刚才", "pinyin": "gāngcái", "meaning": "just now" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l12-t1-line3",
+        "chinese": "你跑得真快！",
+        "pinyin": "Nǐ pǎo de zhēn kuài!",
+        "translation": "You run really fast!",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l12-t1-line4",
+        "chinese": "谢谢。",
+        "pinyin": "Xièxie.",
+        "translation": "Thanks.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l12-t2-line1",
+        "chinese": "你每天几点起床？",
+        "pinyin": "Nǐ měitiān jǐ diǎn qǐchuáng?",
+        "translation": "What time do you get up every day?",
+        "words": [
+          { "word": "起床", "pinyin": "qǐchuáng", "meaning": "to get up" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l12-t2-line2",
+        "chinese": "六点多。",
+        "pinyin": "Liù diǎn duō.",
+        "translation": "Past six.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l12-t2-line3",
+        "chinese": "起得真早！我八点才起床。",
+        "pinyin": "Qǐ de zhēn zǎo! Wǒ bā diǎn cái qǐchuáng.",
+        "translation": "You get up so early! I don't get up until eight.",
+        "words": [
+          { "word": "早", "pinyin": "zǎo", "meaning": "early" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l12-t2-line4",
+        "chinese": "我习惯早起，身体好。",
+        "pinyin": "Wǒ xíguàn zǎoqǐ, shēntǐ hǎo.",
+        "translation": "I'm used to getting up early; it's good for health.",
+        "words": [
+          { "word": "习惯", "pinyin": "xíguàn", "meaning": "habit; to be used to" },
+          { "word": "身体", "pinyin": "shēntǐ", "meaning": "body, health" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l12-t3-line1",
+        "chinese": "医生，我的感冒好了吗？",
+        "pinyin": "Yīshēng, wǒ de gǎnmào hǎo le ma?",
+        "translation": "Doctor, is my cold better?",
+        "words": [
+          { "word": "感冒", "pinyin": "gǎnmào", "meaning": "cold, flu" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l12-t3-line2",
+        "chinese": "好了。药喝了吗？",
+        "pinyin": "Hǎo le. Yào hē le ma?",
+        "translation": "Yes. Have you taken the medicine?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l12-t3-line3",
+        "chinese": "喝了。我觉得现在好多了。",
+        "pinyin": "Hē le. Wǒ juéde xiànzài hǎo duō le.",
+        "translation": "I have. I feel much better now.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l12-t3-line4",
+        "chinese": "那你今天就可以出院了。",
+        "pinyin": "Nà nǐ jīntiān jiù kěyǐ chūyuàn le.",
+        "translation": "Then you can be discharged today.",
+        "words": [
+          { "word": "出院", "pinyin": "chūyuàn", "meaning": "to leave hospital" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l12-t4-line1",
+        "chinese": "大卫，你汉语学得怎么样？",
+        "pinyin": "Dàwèi, nǐ Hànyǔ xué de zěnmeyàng?",
+        "translation": "David, how is your Chinese study?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l12-t4-line2",
+        "chinese": "还不错。我的老师说我进步很快。",
+        "pinyin": "Hái búcuò. Wǒ de lǎoshī shuō wǒ jìnbù hěn kuài.",
+        "translation": "Not bad. My teacher says I'm making fast progress.",
+        "words": [
+          { "word": "进步", "pinyin": "jìnbù", "meaning": "progress" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l12-t4-line3",
+        "chinese": "听说你每天都学习到晚上十一点。",
+        "pinyin": "Tīngshuō nǐ měitiān dōu xuéxí dào wǎnshang shíyī diǎn.",
+        "translation": "I heard you study until 11 PM every day.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l12-t4-line4",
+        "chinese": "是啊，我想早点儿学好汉语。",
+        "pinyin": "Shì a, wǒ xiǎng zǎodiǎnr xuéhǎo Hànyǔ.",
+        "translation": "Yes, I want to master Chinese sooner.",
+        "words": []
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l12-gp1",
+        "title": "状态补语 — Complement of State (verb + 得 + adjective)",
+        "description": "得 connects a verb to an adjective to describe the manner or quality of the action.",
+        "examples": [
+          { "chinese": "你跑得真快！", "pinyin": "Nǐ pǎo de zhēn kuài!", "translation": "You run really fast!" },
+          { "chinese": "起得真早！", "pinyin": "Qǐ de zhēn zǎo!", "translation": "You get up so early!" },
+          { "chinese": "大卫，你汉语学得怎么样？", "pinyin": "Dàwèi, nǐ Hànyǔ xué de zěnmeyàng?", "translation": "David, how is your Chinese study?" }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 13,
+    "title": "门开着呢 — The door is open",
+    "lines": [
+      {
+        "lineId": "hsk2-l13-t1-line1",
+        "chinese": "门开着呢，请进。",
+        "pinyin": "Mén kāizhe ne, qǐng jìn.",
+        "translation": "The door is open; please come in.",
+        "words": [
+          { "word": "着", "pinyin": "zhe", "meaning": "particle indicating a continuous state" },
+          { "word": "进", "pinyin": "jìn", "meaning": "to enter" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l13-t1-line2",
+        "chinese": "谢谢。张医生在吗？",
+        "pinyin": "Xièxie. Zhāng yīshēng zài ma?",
+        "translation": "Thank you. Is Doctor Zhang here?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t1-line3",
+        "chinese": "他正在办公室看着报纸呢。",
+        "pinyin": "Tā zhèngzài bàngōngshì kànzhe bàozhǐ ne.",
+        "translation": "He is in the office reading a newspaper.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t2-line1",
+        "chinese": "听说你女朋友长得很漂亮。",
+        "pinyin": "Tīngshuō nǐ nǚ péngyou zhǎng de hěn piàoliang.",
+        "translation": "I heard your girlfriend is very beautiful.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t2-line2",
+        "chinese": "是啊，她眼睛大大的，笑起来很好看。",
+        "pinyin": "Shì a, tā yǎnjing dàdà de, xiào qǐlái hěn hǎokàn.",
+        "translation": "Yes, she has big eyes and looks lovely when she smiles.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t2-line3",
+        "chinese": "那是谁？是在那儿站着的人吗？",
+        "pinyin": "Nà shì shéi? Shì zài nàr zhànzhe de rén ma?",
+        "translation": "Who is that? The person standing over there?",
+        "words": [
+          { "word": "站着", "pinyin": "zhànzhe", "meaning": "standing" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l13-t2-line4",
+        "chinese": "不是，她是拿着红衣服的那个人。",
+        "pinyin": "Bú shì, tā shì názhe hóng yīfu de nàge rén.",
+        "translation": "No, she is the one holding the red clothes.",
+        "words": [
+          { "word": "拿着", "pinyin": "názhe", "meaning": "holding" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l13-t3-line1",
+        "chinese": "哪儿有卖书的地方？",
+        "pinyin": "Nǎr yǒu mài shū de dìfang?",
+        "translation": "Where is there a place that sells books?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t3-line2",
+        "chinese": "超市旁边有一个，门外放着很多书。",
+        "pinyin": "Chāoshì pángbiān yǒu yí ge, mén wài fàngzhe hěnduō shū.",
+        "translation": "There is one next to the supermarket; there are many books placed outside the door.",
+        "words": [
+          { "word": "超市", "pinyin": "chāoshì", "meaning": "supermarket" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l13-t3-line3",
+        "chinese": "离这儿远吗？",
+        "pinyin": "Lí zhèr yuǎn ma?",
+        "translation": "Is it far from here?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t3-line4",
+        "chinese": "不远，走几分钟就到了。",
+        "pinyin": "Bù yuǎn, zǒu jǐ fēnzhōng jiù dào le.",
+        "translation": "Not far; a few minutes' walk and you're there.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t4-line1",
+        "chinese": "你在看什么呢？",
+        "pinyin": "Nǐ zài kàn shénme ne?",
+        "translation": "What are you looking at?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t4-line2",
+        "chinese": "我在看那张照片。",
+        "pinyin": "Wǒ zài kàn nà zhāng zhàopiàn.",
+        "translation": "I'm looking at that photo.",
+        "words": [
+          { "word": "照片", "pinyin": "zhàopiàn", "meaning": "photo" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l13-t4-line3",
+        "chinese": "照片上的人是谁？",
+        "pinyin": "Zhàopiàn shàng de rén shì shéi?",
+        "translation": "Who is the person in the photo?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l13-t4-line4",
+        "chinese": "是我姐姐，她正坐着看书呢。",
+        "pinyin": "Shì wǒ jiějie, tā zhèng zuòzhe kàn shū ne.",
+        "translation": "It's my older sister; she is sitting and reading.",
+        "words": [
+          { "word": "坐着", "pinyin": "zuòzhe", "meaning": "sitting" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l13-gp1",
+        "title": "\"着\" — Continuous state",
+        "description": "Verb + 着 describes a state that continues after an action. It emphasizes the ongoing result.",
+        "examples": [
+          { "chinese": "门开着呢，请进。", "pinyin": "Mén kāizhe ne, qǐng jìn.", "translation": "The door is open; please come in." },
+          { "chinese": "她是拿着红衣服的那个人。", "pinyin": "Tā shì názhe hóng yīfu de nàge rén.", "translation": "She is the one holding the red clothes." }
+        ]
+      },
+      {
+        "id": "hsk2-l13-gp2",
+        "title": "\"正/正在……呢\" — Action in progress",
+        "description": "正 or 正在…呢 indicates that an action is currently in progress.",
+        "examples": [
+          { "chinese": "他正在办公室看着报纸呢。", "pinyin": "Tā zhèngzài bàngōngshì kànzhe bàozhǐ ne.", "translation": "He is in the office reading a newspaper." },
+          { "chinese": "她正坐着看书呢。", "pinyin": "Tā zhèng zuòzhe kàn shū ne.", "translation": "She is sitting and reading." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 14,
+    "title": "你看过那个电影吗 — Have you seen that movie?",
+    "lines": [
+      {
+        "lineId": "hsk2-l14-t1-line1",
+        "chinese": "你看过那个电影吗？",
+        "pinyin": "Nǐ kànguò nàge diànyǐng ma?",
+        "translation": "Have you seen that movie?",
+        "words": [
+          { "word": "过", "pinyin": "guò", "meaning": "particle for past experience" },
+          { "word": "电影", "pinyin": "diànyǐng", "meaning": "movie" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l14-t1-line2",
+        "chinese": "没看过，听说很有名。",
+        "pinyin": "Méi kànguò, tīngshuō hěn yǒumíng.",
+        "translation": "No, but I heard it's very famous.",
+        "words": [
+          { "word": "有名", "pinyin": "yǒumíng", "meaning": "famous" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l14-t1-line3",
+        "chinese": "我们一起去吧，我也没看过。",
+        "pinyin": "Wǒmen yìqǐ qù ba, wǒ yě méi kànguò.",
+        "translation": "Let's go together; I haven't seen it either.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t1-line4",
+        "chinese": "好，票我已经买好了。",
+        "pinyin": "Hǎo, piào wǒ yǐjīng mǎihǎo le.",
+        "translation": "Okay, I've already bought the tickets.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t2-line1",
+        "chinese": "你来过中国吗？",
+        "pinyin": "Nǐ láiguò Zhōngguó ma?",
+        "translation": "Have you been to China before?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t2-line2",
+        "chinese": "来过一次，那是五年前。",
+        "pinyin": "Láiguò yí cì, nà shì wǔ nián qián.",
+        "translation": "Yes, once, five years ago.",
+        "words": [
+          { "word": "次", "pinyin": "cì", "meaning": "time (measure word)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l14-t2-line3",
+        "chinese": "你觉得北京怎么样？",
+        "pinyin": "Nǐ juéde Běijīng zěnmeyàng?",
+        "translation": "What do you think of Beijing?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t2-line4",
+        "chinese": "很好，北京很大，人也很多。",
+        "pinyin": "Hěn hǎo, Běijīng hěn dà, rén yě hěnduō.",
+        "translation": "Very good; Beijing is very big and has many people.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t3-line1",
+        "chinese": "你见过张老师吗？",
+        "pinyin": "Nǐ jiànguò Zhāng lǎoshī ma?",
+        "translation": "Have you met Teacher Zhang?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t3-line2",
+        "chinese": "没见过。听说他去旅游了。",
+        "pinyin": "Méi jiànguò. Tīngshuō tā qù lǚyóu le.",
+        "translation": "No. I heard he went traveling.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t3-line3",
+        "chinese": "他去哪儿旅游了？",
+        "pinyin": "Tā qù nǎr lǚyóu le?",
+        "translation": "Where did he go?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t3-line4",
+        "chinese": "我也不知道。",
+        "pinyin": "Wǒ yě bù zhīdào.",
+        "translation": "I don't know either.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t4-line1",
+        "chinese": "这个工作你做了多长时间了？",
+        "pinyin": "Zhège gōngzuò nǐ zuò le duō cháng shíjiān le?",
+        "translation": "How long have you been doing this job?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t4-line2",
+        "chinese": "已经做了三年了。",
+        "pinyin": "Yǐjīng zuò le sān nián le.",
+        "translation": "For three years already.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l14-t4-line3",
+        "chinese": "你想换个工作吗？",
+        "pinyin": "Nǐ xiǎng huàn ge gōngzuò ma?",
+        "translation": "Do you want to change jobs?",
+        "words": [
+          { "word": "换", "pinyin": "huàn", "meaning": "to change, to exchange" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l14-t4-line4",
+        "chinese": "不想，我觉得现在的工作很有意思。",
+        "pinyin": "Bù xiǎng, wǒ juéde xiànzài de gōngzuò hěn yǒuyìsi.",
+        "translation": "No, I think my current job is very interesting.",
+        "words": [
+          { "word": "意思", "pinyin": "yìsi", "meaning": "meaning; interesting" }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l14-gp1",
+        "title": "\"过\" — Past experience",
+        "description": "Verb + 过 indicates that the speaker has had the experience of doing something at some point in the past.",
+        "examples": [
+          { "chinese": "你看过那个电影吗？", "pinyin": "Nǐ kànguò nàge diànyǐng ma?", "translation": "Have you seen that movie?" },
+          { "chinese": "你来过中国吗？", "pinyin": "Nǐ láiguò Zhōngguó ma?", "translation": "Have you been to China before?" }
+        ]
+      },
+      {
+        "id": "hsk2-l14-gp2",
+        "title": "动作次数 — Expressing number of times",
+        "description": "Verb + (过) + 次/遍 expresses how many times an action has been performed.",
+        "examples": [
+          { "chinese": "来过一次，那是五年前。", "pinyin": "Láiguò yí cì, nà shì wǔ nián qián.", "translation": "Yes, once, five years ago." }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 2,
+    "lessonNumber": 15,
+    "title": "新年就要到了 — The New Year is almost here",
+    "lines": [
+      {
+        "lineId": "hsk2-l15-t1-line1",
+        "chinese": "时间过得真快，新年就要到了。",
+        "pinyin": "Shíjiān guò de zhēn kuài, xīnnián jiùyào dào le.",
+        "translation": "Time flies; the New Year is coming soon.",
+        "words": [
+          { "word": "新年", "pinyin": "xīnnián", "meaning": "New Year" },
+          { "word": "就要……了", "pinyin": "jiùyào... le", "meaning": "about to, soon" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l15-t1-line2",
+        "chinese": "你新年有什么打算？",
+        "pinyin": "Nǐ xīnnián yǒu shénme dǎsuàn?",
+        "translation": "What are your plans for the New Year?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l15-t1-line3",
+        "chinese": "我准备和家人一起去旅游。",
+        "pinyin": "Wǒ zhǔnbèi hé jiārén yìqǐ qù lǚyóu.",
+        "translation": "I plan to travel with my family.",
+        "words": [
+          { "word": "准备", "pinyin": "zhǔnbèi", "meaning": "to prepare, to plan" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l15-t1-line4",
+        "chinese": "去哪儿？还没想好。",
+        "pinyin": "Qù nǎr? Hái méi xiǎng hǎo.",
+        "translation": "Where to? I haven't decided yet.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l15-t2-line1",
+        "chinese": "你买到回家的车票了吗？",
+        "pinyin": "Nǐ mǎidào huíjiā de chēpiào le ma?",
+        "translation": "Did you manage to buy a ticket home?",
+        "words": [
+          { "word": "车票", "pinyin": "chēpiào", "meaning": "ticket (for bus/train)" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l15-t2-line2",
+        "chinese": "买到了。是明天的。",
+        "pinyin": "Mǎidào le. Shì míngtiān de.",
+        "translation": "Yes, for tomorrow.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l15-t2-line3",
+        "chinese": "几点的火车？",
+        "pinyin": "Jǐ diǎn de huǒchē?",
+        "translation": "What time is the train?",
+        "words": [
+          { "word": "火车", "pinyin": "huǒchē", "meaning": "train" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l15-t2-line4",
+        "chinese": "早上八点。",
+        "pinyin": "Zǎoshang bā diǎn.",
+        "translation": "8 AM.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l15-t3-line1",
+        "chinese": "公共汽车就要来了。",
+        "pinyin": "Gōnggòng qìchē jiùyào lái le.",
+        "translation": "The bus is coming soon.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l15-t3-line2",
+        "chinese": "我们在那儿等。",
+        "pinyin": "Wǒmen zài nàr děng.",
+        "translation": "Let's wait over there.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l15-t3-line3",
+        "chinese": "你看，那是大卫吗？",
+        "pinyin": "Nǐ kàn, nà shì Dàwèi ma?",
+        "translation": "Look, is that David?",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l15-t3-line4",
+        "chinese": "是，他拿着很多东西。",
+        "pinyin": "Shì, tā názhe hěnduō dōngxi.",
+        "translation": "Yes, he is carrying a lot of things.",
+        "words": [
+          { "word": "东西", "pinyin": "dōngxi", "meaning": "thing, stuff" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l15-t4-line1",
+        "chinese": "考试就要开始了，你准备好了吗？",
+        "pinyin": "Kǎoshì jiùyào kāishǐ le, nǐ zhǔnbèi hǎo le ma?",
+        "translation": "The exam is about to start; are you ready?",
+        "words": [
+          { "word": "开始", "pinyin": "kāishǐ", "meaning": "to start" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l15-t4-line2",
+        "chinese": "准备好了。",
+        "pinyin": "Zhǔnbèi hǎo le.",
+        "translation": "Yes, I am.",
+        "words": []
+      },
+      {
+        "lineId": "hsk2-l15-t4-line3",
+        "chinese": "别紧张，你会考得很好的。",
+        "pinyin": "Bié jǐnzhāng, nǐ huì kǎo de hěn hǎo de.",
+        "translation": "Don't be nervous; you will do great.",
+        "words": [
+          { "word": "紧张", "pinyin": "jǐnzhāng", "meaning": "nervous" }
+        ]
+      },
+      {
+        "lineId": "hsk2-l15-t4-line4",
+        "chinese": "谢谢。",
+        "pinyin": "Xièxie.",
+        "translation": "Thanks.",
+        "words": []
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk2-l15-gp1",
+        "title": "\"就要……了\" — About to happen",
+        "description": "就要 + verb + 了 indicates that an action or event is about to happen very soon.",
+        "examples": [
+          { "chinese": "新年就要到了。", "pinyin": "Xīnnián jiùyào dào le.", "translation": "The New Year is coming soon." },
+          { "chinese": "公共汽车就要来了。", "pinyin": "Gōnggòng qìchē jiùyào lái le.", "translation": "The bus is coming soon." },
+          { "chinese": "考试就要开始了。", "pinyin": "Kǎoshì jiùyào kāishǐ le.", "translation": "The exam is about to start." }
+        ]
+      },
+      {
+        "id": "hsk2-l15-gp2",
+        "title": "\"好了\" — Completion complement",
+        "description": "Verb + 好了 indicates that an action has been completed to a satisfactory degree.",
+        "examples": [
+          { "chinese": "准备好了。", "pinyin": "Zhǔnbèi hǎo le.", "translation": "I'm ready (preparations are complete)." },
+          { "chinese": "票我已经买好了。", "pinyin": "Piào wǒ yǐjīng mǎihǎo le.", "translation": "I've already bought the tickets." }
+        ]
+      }
+    ]
+  }
+]
